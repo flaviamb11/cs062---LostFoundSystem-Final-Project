@@ -60,14 +60,17 @@ public class LostFoundCSV {
     private void loadReports() {
         try {
             BufferedReader reader = new BufferedReader(
-                    new FileReader("lost_found_final.csv"));
+                    new FileReader("lost_found_1000_records.csv"));
 
             String line;
+
+            // Skip the header
             reader.readLine();
 
             while ((line = reader.readLine()) != null) {
                 String[] data = line.split(",", -1);
 
+                // Check that each row has seven columns
                 if (data.length != 7) {
                     System.out.println("Skipping invalid row: " + line);
                     continue;
@@ -104,9 +107,5 @@ public class LostFoundCSV {
         System.out.println("Welcome to the 5C Lost and Found System!");
         System.out.println("This program helps students find lost items.");
         System.out.println("Number of reports loaded: " + program.reports.size());
-
-        for (Report report : program.reports) {
-            System.out.println(report);
-        }
     }
 }
