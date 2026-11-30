@@ -4,16 +4,30 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
+import java.util.HashMap;
 
+/**
+ * The LostFoundCSV class manages the 5C Lost and Found System.
+ * It loads lost and found item reports from a CSV dataset,
+ * stores them as Report objects, and prepares them for searching
+ * and matching using data structures.
+ */
 public class LostFoundCSV {
 
     // List to store all reports
     private ArrayList<Report> reports = new ArrayList<>();
 
+    // Hashmap to find reports by ID
+    private HashMap<String, Report> reportsByID = new HashMap<>();
+
     // Scanner to read user input
     private Scanner scanner = new Scanner(System.in);
 
-    // Report Class
+    /**
+     * Represents an individual lost or found item report.
+     * Each report contains an ID, item details, location, date,
+     * and contact information.
+     */
     static class Report {
         String id;
         String itemName;
@@ -56,7 +70,10 @@ public class LostFoundCSV {
         }
     }
 
-    // Load reports from CSV file
+    /**
+     * Reads reports from the CSV file and stores them
+     * as Report objects in the reports ArrayList.
+     */
     private void loadReports() {
         try {
             BufferedReader reader = new BufferedReader(
@@ -87,6 +104,7 @@ public class LostFoundCSV {
                 );
 
                 reports.add(report);
+                reportsByID.put(report.id, report);
             }
 
             reader.close();
@@ -98,11 +116,32 @@ public class LostFoundCSV {
         }
     }
 
+    /**
+     * Searches for a report using its unique ID, ignoring letter case.
+     *
+     * @param id the ID of the report to search for
+     * @return the matching Report object, or null if no report is found
+     */
+    private Report searchByID(String id) {
+        return reportsByID.get(id.toUpperCase());
+    }
+
     // Main method
     public static void main(String[] args) {
         LostFoundCSV program = new LostFoundCSV();
 
         program.loadReports();
+
+        System.out.print("Enter report ID to search: ");
+        String id = program.scanner.nextLine();
+
+        Report result = program.searchByID(id);
+
+        if (result != null) {
+            System.out.println("Search result: " + result);
+        } else {
+            System.out.println("Report not found.");
+        }
 
         System.out.println("Welcome to the 5C Lost and Found System!");
         System.out.println("This program helps students find lost items.");
