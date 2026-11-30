@@ -1,0 +1,1001 @@
+id,itemName,category,description,location,date,contact
+L001,umbrella,Other,pink black umbrella; personal markings,Outdoor Area - Claremont McKenna College,2026-11-15,lost_demo@example.edu
+L002,calculator,Electronics,black graphing calculator; in good condition,Outdoor Area - Scripps College,2026-11-10,lost_demo@example.edu
+L003,tote bag,Bags,gray library tote; stickers on it,Athletic Center - Pomona College,2026-11-12,lost_demo@example.edu
+L004,wallet,Accessories,black brown wallet; small scratch,Library - Claremont McKenna College,2026-11-06,lost_demo@example.edu
+F001,textbook,Books,gray economics textbook; personal markings,Campus Center - Scripps College,2026-11-24,found_demo@example.edu
+F002,tote bag,Bags,white blue tote bag; personal markings,Outdoor Area - Pomona College,2026-11-03,found_demo@example.edu
+F003,tote bag,Bags,pink library tote; in good condition,Dining Hall - Harvey Mudd College,2026-11-07,found_demo@example.edu
+F004,flash drive,Electronics,white USB flash drive; stickers on it,Campus Center - Scripps College,2026-11-14,found_demo@example.edu
+F005,backpack,Bags,brown black backpack; personal markings,Athletic Center - Claremont McKenna College,2026-11-05,found_demo@example.edu
+L005,keys,Keys,red key ring; stickers on it,Library - Claremont McKenna College,2026-11-09,lost_demo@example.edu
+F006,keys,Keys,red silver keys; no visible damage,Outdoor Area - Scripps College,2026-11-23,found_demo@example.edu
+L006,ring,Accessories,green silver ring; stickers on it,Library - Harvey Mudd College,2026-11-14,lost_demo@example.edu
+L007,tote bag,Bags,white blue tote bag; personal markings,Outdoor Area - Pomona College,2026-11-03,lost_demo@example.edu
+F007,phone,Electronics,purple Google Pixel; in good condition,Outdoor Area - Harvey Mudd College,2026-11-16,found_demo@example.edu
+F008,ring,Accessories,green silver ring; stickers on it,Library - Harvey Mudd College,2026-11-14,found_demo@example.edu
+L008,notebook,Books,brown lecture notebook; stickers on it,Athletic Center - Scripps College,2026-11-08,lost_demo@example.edu
+L009,keys,Keys,white keys with keychain; stickers on it,Classroom - Pomona College,2026-11-09,lost_demo@example.edu
+F009,umbrella,Other,brown black umbrella; no visible damage,Honnold-Mudd Library - Pitzer College,2026-11-17,found_demo@example.edu
+F010,calculator,Electronics,black graphing calculator; in good condition,Outdoor Area - Scripps College,2026-11-10,found_demo@example.edu
+L010,jacket,Clothing,blue black jacket; in good condition,Athletic Center - Scripps College,2026-11-24,lost_demo@example.edu
+L011,laptop,Electronics,black HP laptop; personal markings,Dorm - Scripps College,2026-11-10,lost_demo@example.edu
+F011,phone,Electronics,white iPhone; no visible damage,Library - Scripps College,2026-11-19,found_demo@example.edu
+F012,laptop,Electronics,black Dell laptop; in good condition,Honnold-Mudd Library - Harvey Mudd College,2026-11-12,found_demo@example.edu
+L012,water bottle,Water Bottles,black Hydro Flask; in good condition,Campus Center - Claremont McKenna College,2026-11-03,lost_demo@example.edu
+F013,phone,Electronics,red Google Pixel; no visible damage,Honnold-Mudd Library - Harvey Mudd College,2026-11-07,found_demo@example.edu
+L013,bike lock,Other,purple combination bike lock; small scratch,Outdoor Area - Harvey Mudd College,2026-11-16,lost_demo@example.edu
+F014,charger,Electronics,gray USB-C charger; in good condition,Honnold-Mudd Library - Pitzer College,2026-11-01,found_demo@example.edu
+L014,textbook,Books,silver biology textbook; small scratch,Honnold-Mudd Library - Harvey Mudd College,2026-11-04,lost_demo@example.edu
+L015,notebook,Books,purple blue notebook; no visible damage,Dorm - Claremont McKenna College,2026-11-06,lost_demo@example.edu
+F015,student ID,ID Cards,white Pomona student ID; no visible damage,Athletic Center - Harvey Mudd College,2026-11-23,found_demo@example.edu
+L016,glasses,Accessories,silver black glasses; in good condition,Dining Hall - Harvey Mudd College,2026-11-13,lost_demo@example.edu
+L017,headphones,Electronics,white JBL headphones; in good condition,Honnold-Mudd Library - Pomona College,2026-11-20,lost_demo@example.edu
+F016,phone,Electronics,gray iPhone; stickers on it,Athletic Center - Scripps College,2026-11-20,found_demo@example.edu
+L018,jacket,Clothing,gray Nike jacket; no visible damage,Library - Claremont McKenna College,2026-11-19,lost_demo@example.edu
+F017,laptop,Electronics,blue Dell laptop; small scratch,Library - Pomona College,2026-11-09,found_demo@example.edu
+F018,scarf,Clothing,blue red scarf; in good condition,Parking Lot - Claremont McKenna College,2026-11-10,found_demo@example.edu
+F019,student ID,ID Cards,red student identification; small scratch,Parking Lot - Scripps College,2026-11-24,found_demo@example.edu
+L019,backpack,Bags,brown black backpack; personal markings,Athletic Center - Claremont McKenna College,2026-11-05,lost_demo@example.edu
+F020,water bottle,Water Bottles,white Hydro Flask; in good condition,Dorm - Claremont McKenna College,2026-11-18,found_demo@example.edu
+L020,umbrella,Other,pink folding umbrella; personal markings,Dorm - Harvey Mudd College,2026-11-17,lost_demo@example.edu
+L021,laptop,Electronics,pink MacBook Air; small scratch,Campus Center - Harvey Mudd College,2026-11-22,lost_demo@example.edu
+L022,charger,Electronics,gray USB-C charger; in good condition,Honnold-Mudd Library - Pitzer College,2026-11-01,lost_demo@example.edu
+L023,calculator,Electronics,gray TI calculator; no visible damage,Campus Center - Harvey Mudd College,2026-11-09,lost_demo@example.edu
+F021,bike lock,Other,purple combination bike lock; small scratch,Outdoor Area - Harvey Mudd College,2026-11-16,found_demo@example.edu
+L024,ring,Accessories,gray gold ring; personal markings,Athletic Center - Claremont McKenna College,2026-11-14,lost_demo@example.edu
+L025,wallet,Accessories,brown card holder; no visible damage,Classroom - Harvey Mudd College,2026-11-06,lost_demo@example.edu
+L026,calculator,Electronics,silver graphing calculator; in good condition,Dining Hall - Pitzer College,2026-11-11,lost_demo@example.edu
+L027,flash drive,Electronics,silver USB flash drive; no visible damage,Dorm - Pomona College,2026-11-24,lost_demo@example.edu
+F022,notebook,Books,purple blue notebook; no visible damage,Dorm - Claremont McKenna College,2026-11-06,found_demo@example.edu
+L028,student ID,ID Cards,green Pomona student ID; stickers on it,Campus Center - Pomona College,2026-11-11,lost_demo@example.edu
+L029,keys,Keys,purple silver keys; personal markings,Dorm - Pomona College,2026-11-07,lost_demo@example.edu
+F023,bike lock,Other,blue U-lock; no visible damage,Dorm - Pomona College,2026-11-10,found_demo@example.edu
+L030,ring,Accessories,blue silver ring; stickers on it,Classroom - Pitzer College,2026-11-02,lost_demo@example.edu
+F024,laptop,Electronics,brown HP laptop; stickers on it,Classroom - Scripps College,2026-11-01,found_demo@example.edu
+F025,water bottle,Water Bottles,black Hydro Flask; in good condition,Campus Center - Claremont McKenna College,2026-11-03,found_demo@example.edu
+L031,phone,Electronics,purple Google Pixel; in good condition,Outdoor Area - Harvey Mudd College,2026-11-16,lost_demo@example.edu
+L032,laptop,Electronics,brown HP laptop; stickers on it,Classroom - Scripps College,2026-11-01,lost_demo@example.edu
+F026,wallet,Accessories,brown card holder; no visible damage,Classroom - Harvey Mudd College,2026-11-06,found_demo@example.edu
+F027,umbrella,Other,pink blue umbrella; personal markings,Dining Hall - Pomona College,2026-11-01,found_demo@example.edu
+F028,notebook,Books,red lecture notebook; stickers on it,Outdoor Area - Harvey Mudd College,2026-11-16,found_demo@example.edu
+F029,wallet,Accessories,blue black wallet; personal markings,Campus Center - Scripps College,2026-11-19,found_demo@example.edu
+F030,ring,Accessories,green silver ring; personal markings,Athletic Center - Pomona College,2026-11-18,found_demo@example.edu
+F031,laptop,Electronics,blue HP laptop; stickers on it,Campus Center - Pomona College,2026-11-23,found_demo@example.edu
+L033,scarf,Clothing,blue red scarf; in good condition,Parking Lot - Claremont McKenna College,2026-11-10,lost_demo@example.edu
+F032,glasses,Accessories,white glasses case; personal markings,Dorm - Scripps College,2026-11-14,found_demo@example.edu
+L034,textbook,Books,brown economics textbook; no visible damage,Dining Hall - Harvey Mudd College,2026-11-15,lost_demo@example.edu
+L035,glasses,Accessories,white glasses case; personal markings,Dorm - Scripps College,2026-11-14,lost_demo@example.edu
+F033,bike lock,Other,white bike lock; personal markings,Honnold-Mudd Library - Pitzer College,2026-11-06,found_demo@example.edu
+F034,backpack,Bags,purple North Face backpack; in good condition,Outdoor Area - Harvey Mudd College,2026-11-01,found_demo@example.edu
+L036,wallet,Accessories,blue brown wallet; in good condition,Parking Lot - Harvey Mudd College,2026-11-16,lost_demo@example.edu
+L037,keys,Keys,black key ring; in good condition,Classroom - Pitzer College,2026-11-16,lost_demo@example.edu
+F035,bike lock,Other,silver combination bike lock; personal markings,Dining Hall - Harvey Mudd College,2026-11-17,found_demo@example.edu
+F036,charger,Electronics,green laptop charger; stickers on it,Athletic Center - Scripps College,2026-11-11,found_demo@example.edu
+F037,charger,Electronics,red laptop charger; no visible damage,Classroom - Harvey Mudd College,2026-11-18,found_demo@example.edu
+F038,student ID,ID Cards,white Pomona student ID; small scratch,Athletic Center - Claremont McKenna College,2026-11-14,found_demo@example.edu
+L038,umbrella,Other,pink blue umbrella; personal markings,Dining Hall - Pomona College,2026-11-01,lost_demo@example.edu
+F039,phone,Electronics,red Samsung phone; stickers on it,Library - Scripps College,2026-11-14,found_demo@example.edu
+L039,laptop,Electronics,white Dell laptop; personal markings,Classroom - Harvey Mudd College,2026-11-07,lost_demo@example.edu
+L040,umbrella,Other,black folding umbrella; personal markings,Campus Center - Harvey Mudd College,2026-11-20,lost_demo@example.edu
+F040,keys,Keys,red key ring; stickers on it,Library - Claremont McKenna College,2026-11-09,found_demo@example.edu
+F041,wallet,Accessories,black brown wallet; in good condition,Outdoor Area - Scripps College,2026-11-02,found_demo@example.edu
+F042,wallet,Accessories,blue brown wallet; in good condition,Parking Lot - Harvey Mudd College,2026-11-16,found_demo@example.edu
+L041,glasses,Accessories,brown round glasses; small scratch,Library - Pitzer College,2026-11-13,lost_demo@example.edu
+F043,tote bag,Bags,pink blue tote bag; in good condition,Parking Lot - Pomona College,2026-11-19,found_demo@example.edu
+F044,scarf,Clothing,red gray scarf; no visible damage,Dining Hall - Claremont McKenna College,2026-11-11,found_demo@example.edu
+F045,keys,Keys,gray silver keys; in good condition,Campus Center - Scripps College,2026-11-11,found_demo@example.edu
+L042,umbrella,Other,brown black umbrella; no visible damage,Honnold-Mudd Library - Pitzer College,2026-11-17,lost_demo@example.edu
+F046,flash drive,Electronics,silver USB flash drive; no visible damage,Dorm - Pomona College,2026-11-24,found_demo@example.edu
+L043,keys,Keys,white key ring; small scratch,Athletic Center - Pitzer College,2026-11-04,lost_demo@example.edu
+L044,textbook,Books,gray economics textbook; personal markings,Campus Center - Scripps College,2026-11-24,lost_demo@example.edu
+F047,glasses,Accessories,silver black glasses; in good condition,Dining Hall - Harvey Mudd College,2026-11-13,found_demo@example.edu
+F048,umbrella,Other,pink folding umbrella; personal markings,Dorm - Harvey Mudd College,2026-11-17,found_demo@example.edu
+L045,wallet,Accessories,silver black wallet; personal markings,Parking Lot - Claremont McKenna College,2026-11-03,lost_demo@example.edu
+L046,charger,Electronics,green laptop charger; stickers on it,Athletic Center - Scripps College,2026-11-11,lost_demo@example.edu
+L047,headphones,Electronics,green JBL headphones; small scratch,Dining Hall - Harvey Mudd College,2026-11-08,lost_demo@example.edu
+F049,ring,Accessories,gray gold ring; personal markings,Athletic Center - Claremont McKenna College,2026-11-14,found_demo@example.edu
+L048,scarf,Clothing,red gray scarf; no visible damage,Dining Hall - Claremont McKenna College,2026-11-11,lost_demo@example.edu
+L049,notebook,Books,gray blue notebook; stickers on it,Dining Hall - Harvey Mudd College,2026-11-17,lost_demo@example.edu
+F050,calculator,Electronics,green scientific calculator; small scratch,Campus Center - Scripps College,2026-11-23,found_demo@example.edu
+F051,umbrella,Other,black folding umbrella; personal markings,Campus Center - Harvey Mudd College,2026-11-20,found_demo@example.edu
+L050,Umbrella,Personal Items,Contains personal belongings,Campus Store,2026-06-19,student050@example.com
+L051,Watch,Electronics,Black with a silver logo,Dining Hall,2026-08-20,student051@example.com
+L052,Calculator,School Supplies,Found near a seating area,Classroom,2026-08-31,student052@example.com
+L053,Keys,Electronics,Black with a silver logo,Campus Store,2026-11-19,student053@example.com
+L054,Laptop Charger,School Supplies,Found near a seating area,Dining Hall,2026-08-25,student054@example.com
+L055,Calculator,Clothing,Appears to be in good condition,Campus Store,2026-09-17,student055@example.com
+L056,Pencil Case,Electronics,Found near a seating area,Dining Hall,2026-06-19,student056@example.com
+L057,Glasses,Accessories,Found near a seating area,Dining Hall,2026-09-24,student057@example.com
+L058,Student ID,Personal Items,Appears to be in good condition,Student Center,2026-06-29,student058@example.com
+L059,Headphones,Personal Items,Has a small scratch on the side,Classroom,2026-11-29,student059@example.com
+L060,Water Bottle,Clothing,Contains personal belongings,Dormitory,2026-08-14,student060@example.com
+L061,Student ID,School Supplies,Has a distinctive design,Gym,2026-07-19,student061@example.com
+L062,Watch,Accessories,Found near a seating area,Parking Lot,2026-10-24,student062@example.com
+L063,Glasses,Accessories,Found near a seating area,Campus Store,2026-09-17,student063@example.com
+L064,Notebook,Clothing,Found near a seating area,Dormitory,2026-08-17,student064@example.com
+L065,Notebook,Electronics,Has a distinctive design,Dormitory,2026-08-30,student065@example.com
+L066,Keys,Accessories,Has a colored protective cover,Lecture Hall,2026-08-16,student066@example.com
+L067,Notebook,Electronics,Has a colored protective cover,Campus Store,2026-09-02,student067@example.com
+L068,Jacket,Accessories,Has a small scratch on the side,Outdoor Seating Area,2026-09-24,student068@example.com
+L069,Notebook,Electronics,Appears to be in good condition,Parking Lot,2026-07-16,student069@example.com
+L070,Glasses,Accessories,Found near a seating area,Lecture Hall,2026-08-10,student070@example.com
+L071,Sweater,Clothing,Small item with visible markings,Gym,2026-10-20,student071@example.com
+L072,Glasses,Personal Items,Found near a seating area,Campus Store,2026-11-05,student072@example.com
+L073,Water Bottle,School Supplies,Small item with visible markings,Dining Hall,2026-08-09,student073@example.com
+L074,Watch,Clothing,Contains personal belongings,Campus Store,2026-09-22,student074@example.com
+L075,Backpack,Personal Items,Found near a seating area,Outdoor Seating Area,2026-07-05,student075@example.com
+L076,Earbuds,Personal Items,Has a distinctive design,Dining Hall,2026-11-10,student076@example.com
+L077,Pencil Case,Accessories,Appears to be in good condition,Library,2026-08-30,student077@example.com
+L078,Glasses,Electronics,Contains personal belongings,Outdoor Seating Area,2026-10-30,student078@example.com
+L079,Keys,School Supplies,Contains personal belongings,Dormitory,2026-10-13,student079@example.com
+L080,Calculator,Electronics,Black with a silver logo,Student Center,2026-07-12,student080@example.com
+L081,Jacket,Accessories,Small item with visible markings,Dormitory,2026-09-20,student081@example.com
+L082,Wallet,School Supplies,Appears to be in good condition,Library,2026-07-22,student082@example.com
+L083,Calculator,Clothing,Small item with visible markings,Lecture Hall,2026-08-01,student083@example.com
+L084,Earbuds,Clothing,Has a name written on it,Dormitory,2026-07-03,student084@example.com
+L085,Notebook,Electronics,Contains study materials,Lecture Hall,2026-09-14,student085@example.com
+L086,Wallet,Electronics,Appears to be in good condition,Dormitory,2026-08-18,student086@example.com
+L087,Pencil Case,Electronics,Contains personal belongings,Outdoor Seating Area,2026-08-14,student087@example.com
+L088,Notebook,Electronics,Contains personal belongings,Student Center,2026-07-01,student088@example.com
+L089,Phone,Clothing,Has a name written on it,Library,2026-11-26,student089@example.com
+L090,Keys,Personal Items,Has a colored protective cover,Student Center,2026-09-26,student090@example.com
+L091,Pencil Case,Personal Items,Appears to be in good condition,Library,2026-10-07,student091@example.com
+L092,Laptop Charger,Electronics,Has a small scratch on the side,Outdoor Seating Area,2026-07-05,student092@example.com
+L093,Earbuds,Clothing,Found near a seating area,Student Center,2026-08-18,student093@example.com
+L094,Calculator,School Supplies,Has a distinctive design,Student Center,2026-06-11,student094@example.com
+L095,USB Drive,Personal Items,Has a name written on it,Campus Store,2026-09-12,student095@example.com
+L096,USB Drive,School Supplies,Black with a silver logo,Outdoor Seating Area,2026-06-07,student096@example.com
+L097,Jacket,Accessories,Has a name written on it,Gym,2026-11-16,student097@example.com
+L098,Water Bottle,Personal Items,Black with a silver logo,Library,2026-06-03,student098@example.com
+L099,Textbook,Electronics,Has a colored protective cover,Student Center,2026-09-17,student099@example.com
+L100,Backpack,Electronics,Has a distinctive design,Dining Hall,2026-08-10,student100@example.com
+L101,Phone,Clothing,Has a small scratch on the side,Campus Store,2026-10-10,student101@example.com
+L102,Watch,Personal Items,Contains study materials,Lecture Hall,2026-09-26,student102@example.com
+L103,Notebook,Personal Items,Has a name written on it,Classroom,2026-09-21,student103@example.com
+L104,Wallet,Accessories,Contains study materials,Student Center,2026-08-08,student104@example.com
+L105,Lunch Box,Personal Items,Has a name written on it,Dormitory,2026-08-31,student105@example.com
+L106,Water Bottle,Clothing,Has a name written on it,Dormitory,2026-11-19,student106@example.com
+L107,Backpack,Personal Items,Has a name written on it,Library,2026-07-30,student107@example.com
+L108,USB Drive,Electronics,Found near a seating area,Lecture Hall,2026-08-24,student108@example.com
+L109,Phone,Personal Items,Contains personal belongings,Library,2026-08-01,student109@example.com
+L110,Watch,Electronics,Has a name written on it,Dining Hall,2026-08-10,student110@example.com
+L111,Keys,Personal Items,Small item with visible markings,Dormitory,2026-07-24,student111@example.com
+L112,Earbuds,Personal Items,Contains personal belongings,Dormitory,2026-07-09,student112@example.com
+L113,Headphones,Personal Items,Contains personal belongings,Dormitory,2026-11-14,student113@example.com
+L114,Lunch Box,Personal Items,Small item with visible markings,Lecture Hall,2026-07-17,student114@example.com
+L115,Keys,School Supplies,Has a distinctive design,Dormitory,2026-06-25,student115@example.com
+L116,Headphones,Accessories,Has a colored protective cover,Parking Lot,2026-09-17,student116@example.com
+L117,Keys,School Supplies,Contains study materials,Dormitory,2026-08-06,student117@example.com
+L118,Calculator,Electronics,Has a small scratch on the side,Classroom,2026-11-26,student118@example.com
+L119,Earbuds,Clothing,Has a colored protective cover,Library,2026-07-22,student119@example.com
+L120,Lunch Box,Clothing,Contains personal belongings,Dormitory,2026-08-08,student120@example.com
+L121,Phone,Accessories,Has a distinctive design,Dormitory,2026-08-14,student121@example.com
+L122,Jacket,Clothing,Has a distinctive design,Campus Store,2026-08-23,student122@example.com
+L123,USB Drive,Personal Items,Appears to be in good condition,Student Center,2026-07-30,student123@example.com
+L124,Wallet,Accessories,Has a name written on it,Student Center,2026-09-18,student124@example.com
+L125,Water Bottle,Personal Items,Contains personal belongings,Dormitory,2026-06-11,student125@example.com
+L126,Glasses,Electronics,Appears to be in good condition,Classroom,2026-07-24,student126@example.com
+L127,Phone,Personal Items,Contains personal belongings,Dormitory,2026-08-01,student127@example.com
+L128,Keys,School Supplies,Contains study materials,Classroom,2026-09-15,student128@example.com
+L129,Earbuds,Personal Items,Has a colored protective cover,Outdoor Seating Area,2026-08-18,student129@example.com
+L130,Headphones,Clothing,Contains personal belongings,Student Center,2026-09-06,student130@example.com
+L131,Headphones,Personal Items,Has a small scratch on the side,Campus Store,2026-06-03,student131@example.com
+L132,Wallet,Personal Items,Small item with visible markings,Lecture Hall,2026-11-19,student132@example.com
+L133,Backpack,Electronics,Has a distinctive design,Student Center,2026-08-07,student133@example.com
+L134,Earbuds,School Supplies,Contains personal belongings,Library,2026-09-13,student134@example.com
+L135,Backpack,Personal Items,Contains study materials,Classroom,2026-08-26,student135@example.com
+L136,Student ID,School Supplies,Has a colored protective cover,Lecture Hall,2026-08-25,student136@example.com
+L137,Pencil Case,Personal Items,Small item with visible markings,Student Center,2026-09-13,student137@example.com
+L138,Glasses,Clothing,Small item with visible markings,Gym,2026-09-17,student138@example.com
+L139,Watch,Accessories,Appears to be in good condition,Student Center,2026-10-15,student139@example.com
+L140,Wallet,Personal Items,Has a name written on it,Student Center,2026-06-27,student140@example.com
+L141,Headphones,Electronics,Appears to be in good condition,Parking Lot,2026-06-03,student141@example.com
+L142,Sweater,Accessories,Black with a silver logo,Student Center,2026-09-12,student142@example.com
+L143,Watch,Clothing,Contains personal belongings,Lecture Hall,2026-10-27,student143@example.com
+L144,USB Drive,Accessories,Has a small scratch on the side,Gym,2026-06-20,student144@example.com
+L145,Watch,School Supplies,Appears to be in good condition,Dormitory,2026-10-29,student145@example.com
+L146,Laptop Charger,Personal Items,Small item with visible markings,Outdoor Seating Area,2026-10-30,student146@example.com
+L147,Wallet,Clothing,Has a name written on it,Parking Lot,2026-06-22,student147@example.com
+L148,Sweater,Accessories,Contains study materials,Dining Hall,2026-11-04,student148@example.com
+L149,Water Bottle,Electronics,Small item with visible markings,Lecture Hall,2026-11-12,student149@example.com
+L150,Backpack,Clothing,Black with a silver logo,Campus Store,2026-09-08,student150@example.com
+L151,Lunch Box,Clothing,Has a distinctive design,Outdoor Seating Area,2026-09-08,student151@example.com
+L152,Student ID,Personal Items,Has a small scratch on the side,Gym,2026-09-14,student152@example.com
+L153,USB Drive,Accessories,Small item with visible markings,Parking Lot,2026-08-15,student153@example.com
+L154,Umbrella,Personal Items,Has a colored protective cover,Outdoor Seating Area,2026-06-12,student154@example.com
+L155,Umbrella,School Supplies,Contains personal belongings,Dining Hall,2026-07-07,student155@example.com
+L156,Watch,Clothing,Found near a seating area,Student Center,2026-10-25,student156@example.com
+L157,Jacket,Personal Items,Contains study materials,Student Center,2026-06-10,student157@example.com
+L158,Watch,Accessories,Has a small scratch on the side,Parking Lot,2026-09-05,student158@example.com
+L159,Jacket,Electronics,Small item with visible markings,Campus Store,2026-06-10,student159@example.com
+L160,Water Bottle,School Supplies,Black with a silver logo,Student Center,2026-10-26,student160@example.com
+L161,Headphones,Personal Items,Small item with visible markings,Classroom,2026-08-20,student161@example.com
+L162,Headphones,Electronics,Small item with visible markings,Classroom,2026-06-05,student162@example.com
+L163,Backpack,Electronics,Contains personal belongings,Campus Store,2026-08-05,student163@example.com
+L164,Laptop Charger,Accessories,Small item with visible markings,Classroom,2026-06-09,student164@example.com
+L165,Lunch Box,Personal Items,Black with a silver logo,Campus Store,2026-11-05,student165@example.com
+L166,Sweater,Personal Items,Has a name written on it,Classroom,2026-11-23,student166@example.com
+L167,Laptop Charger,Clothing,Small item with visible markings,Campus Store,2026-08-25,student167@example.com
+L168,USB Drive,Personal Items,Small item with visible markings,Student Center,2026-07-29,student168@example.com
+L169,Keys,Accessories,Has a distinctive design,Campus Store,2026-10-03,student169@example.com
+L170,Earbuds,Clothing,Black with a silver logo,Dormitory,2026-10-12,student170@example.com
+L171,Umbrella,Accessories,Has a name written on it,Dining Hall,2026-07-23,student171@example.com
+L172,Backpack,School Supplies,Black with a silver logo,Dormitory,2026-09-01,student172@example.com
+L173,USB Drive,Personal Items,Found near a seating area,Dining Hall,2026-10-26,student173@example.com
+L174,Lunch Box,Electronics,Found near a seating area,Classroom,2026-07-19,student174@example.com
+L175,Student ID,Electronics,Appears to be in good condition,Dining Hall,2026-09-18,student175@example.com
+L176,Watch,Accessories,Has a small scratch on the side,Student Center,2026-07-10,student176@example.com
+L177,Student ID,School Supplies,Found near a seating area,Outdoor Seating Area,2026-07-09,student177@example.com
+L178,Laptop Charger,Clothing,Found near a seating area,Classroom,2026-06-05,student178@example.com
+L179,Water Bottle,Clothing,Has a name written on it,Campus Store,2026-11-17,student179@example.com
+L180,USB Drive,Personal Items,Has a small scratch on the side,Dormitory,2026-10-18,student180@example.com
+L181,Watch,Accessories,Small item with visible markings,Campus Store,2026-08-13,student181@example.com
+L182,Textbook,Electronics,Contains study materials,Dining Hall,2026-07-26,student182@example.com
+L183,Backpack,School Supplies,Black with a silver logo,Dining Hall,2026-08-04,student183@example.com
+L184,Earbuds,Clothing,Appears to be in good condition,Campus Store,2026-10-28,student184@example.com
+L185,Jacket,Clothing,Contains personal belongings,Student Center,2026-11-22,student185@example.com
+L186,Water Bottle,Accessories,Has a colored protective cover,Outdoor Seating Area,2026-07-15,student186@example.com
+L187,Glasses,School Supplies,Black with a silver logo,Parking Lot,2026-07-21,student187@example.com
+L188,Backpack,Personal Items,Has a colored protective cover,Gym,2026-10-20,student188@example.com
+L189,Textbook,Clothing,Found near a seating area,Gym,2026-06-21,student189@example.com
+L190,Phone,School Supplies,Has a colored protective cover,Lecture Hall,2026-06-18,student190@example.com
+L191,Lunch Box,Clothing,Has a distinctive design,Student Center,2026-10-19,student191@example.com
+L192,Lunch Box,Clothing,Has a name written on it,Classroom,2026-11-18,student192@example.com
+L193,Lunch Box,Clothing,Contains study materials,Dormitory,2026-06-04,student193@example.com
+L194,Notebook,Electronics,Has a colored protective cover,Library,2026-11-01,student194@example.com
+L195,Student ID,Clothing,Black with a silver logo,Dining Hall,2026-08-28,student195@example.com
+L196,Keys,School Supplies,Contains personal belongings,Campus Store,2026-10-27,student196@example.com
+L197,Notebook,Electronics,Has a colored protective cover,Parking Lot,2026-07-24,student197@example.com
+L198,Laptop Charger,Clothing,Has a distinctive design,Parking Lot,2026-06-23,student198@example.com
+L199,Laptop Charger,Accessories,Found near a seating area,Dormitory,2026-10-21,student199@example.com
+L200,Water Bottle,School Supplies,Small item with visible markings,Gym,2026-07-15,student200@example.com
+L201,Student ID,Accessories,Small item with visible markings,Dining Hall,2026-07-31,student201@example.com
+L202,Wallet,Accessories,Contains personal belongings,Lecture Hall,2026-08-18,student202@example.com
+L203,Sweater,Accessories,Small item with visible markings,Gym,2026-06-24,student203@example.com
+L204,Textbook,Clothing,Contains personal belongings,Gym,2026-10-18,student204@example.com
+L205,Umbrella,Electronics,Has a small scratch on the side,Library,2026-07-12,student205@example.com
+L206,Umbrella,School Supplies,Contains personal belongings,Outdoor Seating Area,2026-09-24,student206@example.com
+L207,Student ID,Clothing,Contains personal belongings,Classroom,2026-09-07,student207@example.com
+L208,Water Bottle,Clothing,Black with a silver logo,Parking Lot,2026-07-23,student208@example.com
+L209,USB Drive,School Supplies,Appears to be in good condition,Outdoor Seating Area,2026-11-19,student209@example.com
+L210,Keys,Personal Items,Black with a silver logo,Parking Lot,2026-11-03,student210@example.com
+L211,Pencil Case,Personal Items,Appears to be in good condition,Gym,2026-06-03,student211@example.com
+L212,Watch,Electronics,Has a small scratch on the side,Classroom,2026-08-17,student212@example.com
+L213,Phone,School Supplies,Has a name written on it,Parking Lot,2026-08-22,student213@example.com
+L214,Headphones,Personal Items,Contains personal belongings,Lecture Hall,2026-10-24,student214@example.com
+L215,Laptop Charger,School Supplies,Contains study materials,Campus Store,2026-08-16,student215@example.com
+L216,Phone,Personal Items,Has a distinctive design,Library,2026-08-16,student216@example.com
+L217,Earbuds,Clothing,Black with a silver logo,Campus Store,2026-11-26,student217@example.com
+L218,Earbuds,Clothing,Found near a seating area,Outdoor Seating Area,2026-08-31,student218@example.com
+L219,Headphones,School Supplies,Appears to be in good condition,Student Center,2026-06-30,student219@example.com
+L220,Wallet,Clothing,Contains study materials,Classroom,2026-09-19,student220@example.com
+L221,Headphones,Accessories,Black with a silver logo,Library,2026-11-25,student221@example.com
+L222,Student ID,School Supplies,Has a distinctive design,Gym,2026-06-11,student222@example.com
+L223,Notebook,Accessories,Black with a silver logo,Outdoor Seating Area,2026-09-11,student223@example.com
+L224,Wallet,Personal Items,Contains study materials,Outdoor Seating Area,2026-06-25,student224@example.com
+L225,USB Drive,School Supplies,Found near a seating area,Dining Hall,2026-11-07,student225@example.com
+L226,Sweater,Electronics,Found near a seating area,Parking Lot,2026-08-05,student226@example.com
+L227,Pencil Case,Accessories,Found near a seating area,Outdoor Seating Area,2026-07-19,student227@example.com
+L228,Calculator,Accessories,Has a distinctive design,Student Center,2026-11-16,student228@example.com
+L229,Water Bottle,Electronics,Contains personal belongings,Student Center,2026-06-20,student229@example.com
+L230,Calculator,Electronics,Small item with visible markings,Dining Hall,2026-06-19,student230@example.com
+L231,Wallet,Personal Items,Small item with visible markings,Gym,2026-07-23,student231@example.com
+L232,Watch,Clothing,Has a colored protective cover,Campus Store,2026-07-14,student232@example.com
+L233,Watch,Personal Items,Contains study materials,Student Center,2026-06-09,student233@example.com
+L234,Laptop Charger,Clothing,Small item with visible markings,Dormitory,2026-06-27,student234@example.com
+L235,Laptop Charger,Clothing,Found near a seating area,Classroom,2026-11-05,student235@example.com
+L236,Glasses,Personal Items,Appears to be in good condition,Outdoor Seating Area,2026-10-01,student236@example.com
+L237,Calculator,Accessories,Black with a silver logo,Dining Hall,2026-08-12,student237@example.com
+L238,Keys,Electronics,Has a small scratch on the side,Campus Store,2026-09-23,student238@example.com
+L239,Sweater,Electronics,Found near a seating area,Dining Hall,2026-07-06,student239@example.com
+L240,Backpack,Clothing,Contains study materials,Lecture Hall,2026-09-17,student240@example.com
+L241,Notebook,School Supplies,Appears to be in good condition,Dormitory,2026-10-03,student241@example.com
+L242,Textbook,Electronics,Has a colored protective cover,Lecture Hall,2026-07-31,student242@example.com
+L243,Sweater,School Supplies,Black with a silver logo,Library,2026-06-19,student243@example.com
+L244,Student ID,Clothing,Has a colored protective cover,Campus Store,2026-07-18,student244@example.com
+L245,Keys,Clothing,Small item with visible markings,Classroom,2026-07-27,student245@example.com
+L246,Watch,Clothing,Contains personal belongings,Dining Hall,2026-11-04,student246@example.com
+L247,Calculator,Electronics,Found near a seating area,Dining Hall,2026-09-13,student247@example.com
+L248,Laptop Charger,Accessories,Has a small scratch on the side,Dormitory,2026-07-29,student248@example.com
+L249,USB Drive,Electronics,Has a small scratch on the side,Campus Store,2026-09-13,student249@example.com
+L250,Headphones,Clothing,Appears to be in good condition,Outdoor Seating Area,2026-08-15,student250@example.com
+L251,Headphones,School Supplies,Has a small scratch on the side,Outdoor Seating Area,2026-09-10,student251@example.com
+L252,Lunch Box,Accessories,Has a small scratch on the side,Gym,2026-11-02,student252@example.com
+L253,Phone,Personal Items,Appears to be in good condition,Outdoor Seating Area,2026-10-04,student253@example.com
+L254,Umbrella,Personal Items,Has a colored protective cover,Dormitory,2026-09-30,student254@example.com
+L255,Sweater,Personal Items,Contains study materials,Library,2026-09-16,student255@example.com
+L256,Umbrella,Clothing,Has a distinctive design,Parking Lot,2026-06-15,student256@example.com
+L257,Pencil Case,Personal Items,Has a distinctive design,Gym,2026-11-07,student257@example.com
+L258,Notebook,Accessories,Has a colored protective cover,Gym,2026-10-22,student258@example.com
+L259,Notebook,Clothing,Has a name written on it,Dining Hall,2026-08-19,student259@example.com
+L260,Umbrella,School Supplies,Small item with visible markings,Dormitory,2026-10-25,student260@example.com
+L261,Sweater,Clothing,Contains personal belongings,Campus Store,2026-09-20,student261@example.com
+L262,Textbook,School Supplies,Contains study materials,Dining Hall,2026-09-30,student262@example.com
+L263,Notebook,Clothing,Appears to be in good condition,Dormitory,2026-11-28,student263@example.com
+L264,Student ID,Electronics,Contains personal belongings,Student Center,2026-09-03,student264@example.com
+L265,USB Drive,Electronics,Small item with visible markings,Classroom,2026-11-15,student265@example.com
+L266,Student ID,School Supplies,Found near a seating area,Dining Hall,2026-10-29,student266@example.com
+L267,Wallet,Clothing,Black with a silver logo,Outdoor Seating Area,2026-09-28,student267@example.com
+L268,Phone,School Supplies,Black with a silver logo,Classroom,2026-10-21,student268@example.com
+L269,Textbook,Accessories,Small item with visible markings,Dormitory,2026-10-28,student269@example.com
+L270,Calculator,Personal Items,Has a distinctive design,Dining Hall,2026-11-24,student270@example.com
+L271,Glasses,Accessories,Contains study materials,Outdoor Seating Area,2026-10-01,student271@example.com
+L272,Textbook,Personal Items,Contains personal belongings,Lecture Hall,2026-09-22,student272@example.com
+L273,Phone,Clothing,Contains study materials,Campus Store,2026-07-13,student273@example.com
+L274,Notebook,Accessories,Has a small scratch on the side,Dining Hall,2026-06-05,student274@example.com
+L275,Keys,School Supplies,Has a distinctive design,Gym,2026-06-05,student275@example.com
+L276,Sweater,School Supplies,Black with a silver logo,Library,2026-06-17,student276@example.com
+L277,Jacket,Personal Items,Has a colored protective cover,Student Center,2026-09-22,student277@example.com
+L278,Lunch Box,Personal Items,Small item with visible markings,Library,2026-10-17,student278@example.com
+L279,Headphones,Accessories,Appears to be in good condition,Library,2026-09-12,student279@example.com
+L280,Student ID,Accessories,Black with a silver logo,Dining Hall,2026-09-12,student280@example.com
+L281,Notebook,Accessories,Small item with visible markings,Outdoor Seating Area,2026-08-15,student281@example.com
+L282,Keys,Clothing,Appears to be in good condition,Parking Lot,2026-07-01,student282@example.com
+L283,Jacket,Clothing,Found near a seating area,Parking Lot,2026-08-31,student283@example.com
+L284,Pencil Case,School Supplies,Contains personal belongings,Campus Store,2026-11-28,student284@example.com
+L285,Sweater,Accessories,Black with a silver logo,Parking Lot,2026-06-05,student285@example.com
+L286,Laptop Charger,Clothing,Contains study materials,Student Center,2026-06-06,student286@example.com
+L287,Glasses,Clothing,Found near a seating area,Dormitory,2026-10-29,student287@example.com
+L288,Sweater,Clothing,Has a name written on it,Dining Hall,2026-11-27,student288@example.com
+L289,Wallet,Personal Items,Has a small scratch on the side,Classroom,2026-10-02,student289@example.com
+L290,Water Bottle,Clothing,Has a small scratch on the side,Library,2026-10-27,student290@example.com
+L291,USB Drive,Accessories,Small item with visible markings,Outdoor Seating Area,2026-11-03,student291@example.com
+L292,Backpack,Accessories,Contains study materials,Gym,2026-11-09,student292@example.com
+L293,Backpack,School Supplies,Contains study materials,Library,2026-08-25,student293@example.com
+L294,Watch,Accessories,Has a small scratch on the side,Dining Hall,2026-07-15,student294@example.com
+L295,Watch,School Supplies,Contains personal belongings,Lecture Hall,2026-11-02,student295@example.com
+L296,Phone,School Supplies,Contains personal belongings,Dormitory,2026-07-18,student296@example.com
+L297,Glasses,School Supplies,Small item with visible markings,Parking Lot,2026-07-28,student297@example.com
+L298,Keys,Personal Items,Has a name written on it,Gym,2026-06-14,student298@example.com
+L299,Backpack,Electronics,Has a small scratch on the side,Outdoor Seating Area,2026-06-24,student299@example.com
+L300,Textbook,Clothing,Contains study materials,Dormitory,2026-10-13,student300@example.com
+L301,Sweater,Clothing,Small item with visible markings,Library,2026-07-17,student301@example.com
+L302,Student ID,Electronics,Has a colored protective cover,Outdoor Seating Area,2026-09-25,student302@example.com
+L303,Glasses,Electronics,Has a distinctive design,Student Center,2026-11-29,student303@example.com
+L304,Textbook,Personal Items,Black with a silver logo,Outdoor Seating Area,2026-07-20,student304@example.com
+L305,Umbrella,Accessories,Has a small scratch on the side,Dining Hall,2026-09-25,student305@example.com
+L306,Wallet,School Supplies,Contains personal belongings,Gym,2026-10-02,student306@example.com
+L307,Lunch Box,Clothing,Has a small scratch on the side,Classroom,2026-09-14,student307@example.com
+L308,Student ID,Clothing,Contains personal belongings,Gym,2026-09-17,student308@example.com
+L309,Glasses,School Supplies,Black with a silver logo,Classroom,2026-09-03,student309@example.com
+L310,Earbuds,Personal Items,Appears to be in good condition,Parking Lot,2026-10-13,student310@example.com
+L311,Glasses,Clothing,Has a distinctive design,Campus Store,2026-06-12,student311@example.com
+L312,Calculator,Personal Items,Appears to be in good condition,Library,2026-11-14,student312@example.com
+L313,Notebook,Personal Items,Has a distinctive design,Library,2026-07-06,student313@example.com
+L314,Pencil Case,Personal Items,Has a distinctive design,Student Center,2026-09-26,student314@example.com
+L315,Laptop Charger,Clothing,Black with a silver logo,Dormitory,2026-06-15,student315@example.com
+L316,Wallet,Clothing,Contains study materials,Student Center,2026-10-24,student316@example.com
+L317,Jacket,Electronics,Small item with visible markings,Student Center,2026-11-07,student317@example.com
+L318,Watch,School Supplies,Contains personal belongings,Dining Hall,2026-08-06,student318@example.com
+L319,Watch,Electronics,Found near a seating area,Classroom,2026-08-08,student319@example.com
+L320,USB Drive,Electronics,Black with a silver logo,Student Center,2026-10-01,student320@example.com
+L321,Student ID,Personal Items,Has a colored protective cover,Outdoor Seating Area,2026-09-25,student321@example.com
+L322,Notebook,Electronics,Contains personal belongings,Campus Store,2026-11-11,student322@example.com
+L323,Keys,Personal Items,Black with a silver logo,Classroom,2026-07-30,student323@example.com
+L324,Umbrella,School Supplies,Has a name written on it,Lecture Hall,2026-10-05,student324@example.com
+L325,Backpack,Electronics,Has a name written on it,Dining Hall,2026-09-29,student325@example.com
+L326,USB Drive,School Supplies,Appears to be in good condition,Outdoor Seating Area,2026-07-11,student326@example.com
+L327,Water Bottle,Accessories,Has a colored protective cover,Parking Lot,2026-07-21,student327@example.com
+L328,Calculator,School Supplies,Appears to be in good condition,Outdoor Seating Area,2026-09-29,student328@example.com
+L329,Laptop Charger,Clothing,Small item with visible markings,Parking Lot,2026-10-14,student329@example.com
+L330,Phone,School Supplies,Black with a silver logo,Campus Store,2026-11-20,student330@example.com
+L331,USB Drive,Clothing,Small item with visible markings,Campus Store,2026-11-19,student331@example.com
+L332,Wallet,Accessories,Contains study materials,Campus Store,2026-07-29,student332@example.com
+L333,Jacket,School Supplies,Appears to be in good condition,Dining Hall,2026-09-21,student333@example.com
+L334,Student ID,Electronics,Contains study materials,Outdoor Seating Area,2026-07-03,student334@example.com
+L335,Umbrella,Personal Items,Has a name written on it,Dining Hall,2026-10-24,student335@example.com
+L336,USB Drive,Accessories,Has a small scratch on the side,Parking Lot,2026-09-26,student336@example.com
+L337,Umbrella,Clothing,Has a distinctive design,Library,2026-07-06,student337@example.com
+L338,Keys,School Supplies,Contains personal belongings,Outdoor Seating Area,2026-10-11,student338@example.com
+L339,Water Bottle,Accessories,Black with a silver logo,Library,2026-10-22,student339@example.com
+L340,Laptop Charger,Accessories,Black with a silver logo,Student Center,2026-09-21,student340@example.com
+L341,Wallet,School Supplies,Has a name written on it,Outdoor Seating Area,2026-09-09,student341@example.com
+L342,Pencil Case,Clothing,Has a small scratch on the side,Dining Hall,2026-10-15,student342@example.com
+L343,Lunch Box,Clothing,Has a colored protective cover,Dormitory,2026-06-03,student343@example.com
+L344,Jacket,School Supplies,Appears to be in good condition,Outdoor Seating Area,2026-09-30,student344@example.com
+L345,Calculator,School Supplies,Has a small scratch on the side,Campus Store,2026-10-29,student345@example.com
+L346,Student ID,School Supplies,Contains study materials,Lecture Hall,2026-08-03,student346@example.com
+L347,Headphones,Electronics,Black with a silver logo,Lecture Hall,2026-09-27,student347@example.com
+L348,Notebook,Clothing,Black with a silver logo,Gym,2026-09-21,student348@example.com
+L349,Laptop Charger,School Supplies,Contains personal belongings,Parking Lot,2026-07-23,student349@example.com
+L350,Pencil Case,Personal Items,Black with a silver logo,Campus Store,2026-11-28,student350@example.com
+L351,Umbrella,Accessories,Has a small scratch on the side,Parking Lot,2026-07-08,student351@example.com
+L352,Headphones,Accessories,Contains personal belongings,Outdoor Seating Area,2026-10-25,student352@example.com
+L353,Sweater,Clothing,Has a name written on it,Student Center,2026-11-26,student353@example.com
+L354,Jacket,School Supplies,Has a small scratch on the side,Student Center,2026-11-22,student354@example.com
+L355,Notebook,Clothing,Found near a seating area,Lecture Hall,2026-08-23,student355@example.com
+L356,Umbrella,Accessories,Black with a silver logo,Classroom,2026-06-04,student356@example.com
+L357,Student ID,Electronics,Small item with visible markings,Outdoor Seating Area,2026-07-05,student357@example.com
+L358,Sweater,School Supplies,Has a small scratch on the side,Classroom,2026-07-14,student358@example.com
+L359,Calculator,Accessories,Has a colored protective cover,Gym,2026-06-08,student359@example.com
+L360,Backpack,Clothing,Contains study materials,Dining Hall,2026-10-18,student360@example.com
+L361,Watch,School Supplies,Has a small scratch on the side,Parking Lot,2026-10-31,student361@example.com
+L362,Wallet,Clothing,Has a distinctive design,Dormitory,2026-10-14,student362@example.com
+L363,Watch,School Supplies,Has a colored protective cover,Student Center,2026-10-14,student363@example.com
+L364,Backpack,Accessories,Has a name written on it,Dormitory,2026-10-26,student364@example.com
+L365,Pencil Case,Accessories,Appears to be in good condition,Outdoor Seating Area,2026-07-14,student365@example.com
+L366,Sweater,Accessories,Contains personal belongings,Library,2026-07-18,student366@example.com
+L367,Headphones,Accessories,Small item with visible markings,Campus Store,2026-10-13,student367@example.com
+L368,Jacket,Accessories,Has a name written on it,Outdoor Seating Area,2026-06-10,student368@example.com
+L369,Keys,School Supplies,Found near a seating area,Parking Lot,2026-07-20,student369@example.com
+L370,Wallet,Electronics,Has a colored protective cover,Classroom,2026-11-04,student370@example.com
+L371,Earbuds,Personal Items,Small item with visible markings,Lecture Hall,2026-10-31,student371@example.com
+L372,Pencil Case,Personal Items,Found near a seating area,Campus Store,2026-10-18,student372@example.com
+L373,Phone,School Supplies,Appears to be in good condition,Outdoor Seating Area,2026-11-25,student373@example.com
+L374,Earbuds,School Supplies,Found near a seating area,Campus Store,2026-09-06,student374@example.com
+L375,Student ID,Accessories,Black with a silver logo,Library,2026-06-05,student375@example.com
+L376,Lunch Box,Accessories,Contains study materials,Dormitory,2026-06-11,student376@example.com
+L377,Water Bottle,Electronics,Has a colored protective cover,Campus Store,2026-11-13,student377@example.com
+L378,Jacket,Electronics,Has a colored protective cover,Campus Store,2026-07-20,student378@example.com
+L379,Pencil Case,Personal Items,Has a colored protective cover,Lecture Hall,2026-10-30,student379@example.com
+L380,Headphones,Personal Items,Has a distinctive design,Outdoor Seating Area,2026-09-22,student380@example.com
+L381,Water Bottle,Clothing,Black with a silver logo,Dining Hall,2026-07-11,student381@example.com
+L382,Earbuds,School Supplies,Has a small scratch on the side,Student Center,2026-11-19,student382@example.com
+L383,Phone,Clothing,Has a small scratch on the side,Classroom,2026-09-30,student383@example.com
+L384,Earbuds,Accessories,Contains personal belongings,Library,2026-07-23,student384@example.com
+L385,Earbuds,Personal Items,Has a distinctive design,Dining Hall,2026-09-08,student385@example.com
+L386,Textbook,School Supplies,Has a small scratch on the side,Outdoor Seating Area,2026-11-26,student386@example.com
+L387,Calculator,School Supplies,Contains study materials,Dining Hall,2026-11-04,student387@example.com
+L388,Backpack,Accessories,Found near a seating area,Outdoor Seating Area,2026-07-22,student388@example.com
+L389,Headphones,Clothing,Contains study materials,Dining Hall,2026-10-17,student389@example.com
+L390,Earbuds,Electronics,Small item with visible markings,Gym,2026-07-02,student390@example.com
+L391,Notebook,Personal Items,Appears to be in good condition,Library,2026-11-22,student391@example.com
+L392,Glasses,Accessories,Black with a silver logo,Dormitory,2026-09-07,student392@example.com
+L393,Laptop Charger,Personal Items,Contains personal belongings,Parking Lot,2026-06-06,student393@example.com
+L394,Backpack,Clothing,Has a small scratch on the side,Student Center,2026-08-17,student394@example.com
+L395,Earbuds,School Supplies,Small item with visible markings,Lecture Hall,2026-08-13,student395@example.com
+L396,Earbuds,Electronics,Has a colored protective cover,Lecture Hall,2026-10-02,student396@example.com
+L397,Glasses,Clothing,Small item with visible markings,Outdoor Seating Area,2026-07-14,student397@example.com
+L398,Keys,Personal Items,Has a distinctive design,Classroom,2026-08-01,student398@example.com
+L399,Backpack,Clothing,Small item with visible markings,Gym,2026-08-19,student399@example.com
+L400,Pencil Case,Accessories,Appears to be in good condition,Dining Hall,2026-11-20,student400@example.com
+L401,Umbrella,Clothing,Has a name written on it,Campus Store,2026-10-13,student401@example.com
+L402,Water Bottle,Personal Items,Has a name written on it,Campus Store,2026-07-26,student402@example.com
+L403,Wallet,Electronics,Small item with visible markings,Gym,2026-10-22,student403@example.com
+L404,Pencil Case,Electronics,Black with a silver logo,Student Center,2026-09-23,student404@example.com
+L405,Textbook,School Supplies,Black with a silver logo,Dormitory,2026-06-27,student405@example.com
+L406,Earbuds,Personal Items,Has a colored protective cover,Library,2026-11-27,student406@example.com
+L407,Backpack,School Supplies,Has a small scratch on the side,Dining Hall,2026-08-11,student407@example.com
+L408,Water Bottle,Accessories,Has a distinctive design,Gym,2026-06-15,student408@example.com
+L409,Keys,Clothing,Has a distinctive design,Outdoor Seating Area,2026-11-06,student409@example.com
+L410,Glasses,School Supplies,Has a colored protective cover,Classroom,2026-08-14,student410@example.com
+L411,Notebook,Personal Items,Contains study materials,Lecture Hall,2026-09-07,student411@example.com
+L412,Calculator,School Supplies,Contains study materials,Dining Hall,2026-11-29,student412@example.com
+L413,Sweater,Clothing,Has a distinctive design,Library,2026-10-22,student413@example.com
+L414,Earbuds,Clothing,Found near a seating area,Gym,2026-11-19,student414@example.com
+L415,Glasses,Personal Items,Appears to be in good condition,Dormitory,2026-11-27,student415@example.com
+L416,USB Drive,Personal Items,Found near a seating area,Dormitory,2026-09-05,student416@example.com
+L417,USB Drive,Personal Items,Contains personal belongings,Student Center,2026-10-09,student417@example.com
+L418,USB Drive,School Supplies,Found near a seating area,Library,2026-06-23,student418@example.com
+L419,Lunch Box,School Supplies,Has a small scratch on the side,Lecture Hall,2026-09-09,student419@example.com
+L420,Sweater,Electronics,Contains personal belongings,Gym,2026-07-18,student420@example.com
+L421,Wallet,Accessories,Has a name written on it,Student Center,2026-10-22,student421@example.com
+L422,Lunch Box,Electronics,Contains study materials,Outdoor Seating Area,2026-06-20,student422@example.com
+L423,Pencil Case,Electronics,Small item with visible markings,Classroom,2026-10-18,student423@example.com
+L424,Headphones,Accessories,Small item with visible markings,Gym,2026-11-26,student424@example.com
+L425,Calculator,Personal Items,Appears to be in good condition,Student Center,2026-10-29,student425@example.com
+L426,Headphones,School Supplies,Has a colored protective cover,Dining Hall,2026-09-16,student426@example.com
+L427,Jacket,Accessories,Has a name written on it,Parking Lot,2026-07-18,student427@example.com
+L428,Phone,School Supplies,Found near a seating area,Student Center,2026-10-20,student428@example.com
+L429,Watch,Electronics,Has a colored protective cover,Campus Store,2026-07-07,student429@example.com
+L430,Keys,Clothing,Black with a silver logo,Parking Lot,2026-08-03,student430@example.com
+L431,Calculator,Clothing,Has a name written on it,Gym,2026-09-06,student431@example.com
+L432,Headphones,Accessories,Found near a seating area,Parking Lot,2026-10-15,student432@example.com
+L433,Notebook,Clothing,Has a distinctive design,Parking Lot,2026-06-10,student433@example.com
+L434,Student ID,Electronics,Has a name written on it,Dormitory,2026-09-17,student434@example.com
+L435,Jacket,Clothing,Contains study materials,Gym,2026-06-10,student435@example.com
+L436,Phone,Personal Items,Has a colored protective cover,Gym,2026-07-26,student436@example.com
+L437,Jacket,Electronics,Has a distinctive design,Gym,2026-10-22,student437@example.com
+L438,Glasses,Clothing,Has a colored protective cover,Lecture Hall,2026-09-08,student438@example.com
+L439,Calculator,School Supplies,Has a distinctive design,Campus Store,2026-09-06,student439@example.com
+L440,Glasses,Accessories,Small item with visible markings,Gym,2026-11-05,student440@example.com
+L441,Backpack,School Supplies,Has a name written on it,Dining Hall,2026-06-14,student441@example.com
+L442,Headphones,Accessories,Appears to be in good condition,Lecture Hall,2026-11-04,student442@example.com
+L443,Keys,Personal Items,Contains study materials,Lecture Hall,2026-09-26,student443@example.com
+L444,Jacket,Electronics,Has a small scratch on the side,Gym,2026-07-26,student444@example.com
+L445,Watch,Accessories,Has a name written on it,Dormitory,2026-09-10,student445@example.com
+L446,USB Drive,Personal Items,Contains personal belongings,Campus Store,2026-06-29,student446@example.com
+L447,USB Drive,Accessories,Has a colored protective cover,Library,2026-09-17,student447@example.com
+L448,Sweater,Clothing,Has a distinctive design,Dining Hall,2026-07-05,student448@example.com
+L449,Keys,Personal Items,Small item with visible markings,Dining Hall,2026-10-20,student449@example.com
+L450,Headphones,Accessories,Contains personal belongings,Gym,2026-11-23,student450@example.com
+L451,Jacket,Personal Items,Black with a silver logo,Dormitory,2026-10-24,student451@example.com
+L452,Jacket,Clothing,Found near a seating area,Outdoor Seating Area,2026-09-10,student452@example.com
+L453,Laptop Charger,School Supplies,Contains study materials,Parking Lot,2026-10-30,student453@example.com
+L454,Glasses,Electronics,Small item with visible markings,Campus Store,2026-07-10,student454@example.com
+L455,Sweater,Clothing,Has a small scratch on the side,Student Center,2026-10-29,student455@example.com
+L456,Wallet,School Supplies,Has a colored protective cover,Campus Store,2026-07-21,student456@example.com
+L457,USB Drive,Personal Items,Contains personal belongings,Gym,2026-09-14,student457@example.com
+L458,Headphones,Clothing,Has a distinctive design,Classroom,2026-08-04,student458@example.com
+L459,Pencil Case,Personal Items,Found near a seating area,Student Center,2026-06-08,student459@example.com
+L460,Sweater,Electronics,Has a name written on it,Parking Lot,2026-09-23,student460@example.com
+L461,Laptop Charger,School Supplies,Has a name written on it,Dining Hall,2026-11-26,student461@example.com
+L462,Notebook,Accessories,Contains study materials,Classroom,2026-08-19,student462@example.com
+L463,Earbuds,School Supplies,Black with a silver logo,Dormitory,2026-11-04,student463@example.com
+L464,Student ID,Clothing,Has a colored protective cover,Dormitory,2026-07-22,student464@example.com
+L465,Textbook,Clothing,Has a small scratch on the side,Gym,2026-07-25,student465@example.com
+L466,Glasses,Accessories,Has a name written on it,Student Center,2026-10-22,student466@example.com
+L467,Umbrella,Accessories,Contains personal belongings,Classroom,2026-09-05,student467@example.com
+L468,Jacket,Personal Items,Black with a silver logo,Campus Store,2026-06-13,student468@example.com
+L469,Student ID,Personal Items,Has a small scratch on the side,Dining Hall,2026-06-21,student469@example.com
+L470,Headphones,Personal Items,Contains study materials,Dormitory,2026-06-11,student470@example.com
+L471,Keys,Personal Items,Has a colored protective cover,Campus Store,2026-11-27,student471@example.com
+L472,Watch,Accessories,Has a small scratch on the side,Gym,2026-07-21,student472@example.com
+L473,Earbuds,Electronics,Black with a silver logo,Dining Hall,2026-11-01,student473@example.com
+L474,Jacket,Accessories,Contains personal belongings,Campus Store,2026-06-29,student474@example.com
+L475,Earbuds,School Supplies,Small item with visible markings,Dining Hall,2026-07-25,student475@example.com
+L476,Sweater,Personal Items,Has a small scratch on the side,Library,2026-11-15,student476@example.com
+L477,Textbook,Clothing,Has a distinctive design,Parking Lot,2026-07-05,student477@example.com
+L478,Wallet,Electronics,Contains personal belongings,Lecture Hall,2026-07-10,student478@example.com
+L479,Headphones,School Supplies,Has a colored protective cover,Campus Store,2026-09-20,student479@example.com
+L480,Umbrella,School Supplies,Contains personal belongings,Dormitory,2026-08-30,student480@example.com
+L481,Water Bottle,Personal Items,Appears to be in good condition,Campus Store,2026-08-16,student481@example.com
+L482,Backpack,Personal Items,Found near a seating area,Outdoor Seating Area,2026-10-27,student482@example.com
+L483,Watch,School Supplies,Contains study materials,Dining Hall,2026-10-05,student483@example.com
+L484,Student ID,School Supplies,Found near a seating area,Gym,2026-06-05,student484@example.com
+L485,Student ID,Accessories,Appears to be in good condition,Outdoor Seating Area,2026-08-13,student485@example.com
+L486,USB Drive,Electronics,Appears to be in good condition,Lecture Hall,2026-08-31,student486@example.com
+L487,Lunch Box,Clothing,Has a small scratch on the side,Dormitory,2026-09-15,student487@example.com
+L488,Student ID,Accessories,Has a distinctive design,Library,2026-10-11,student488@example.com
+L489,Umbrella,Personal Items,Appears to be in good condition,Lecture Hall,2026-07-04,student489@example.com
+L490,Glasses,Clothing,Found near a seating area,Campus Store,2026-07-08,student490@example.com
+L491,Water Bottle,Electronics,Appears to be in good condition,Gym,2026-07-02,student491@example.com
+L492,Earbuds,Accessories,Small item with visible markings,Parking Lot,2026-08-20,student492@example.com
+L493,Notebook,Personal Items,Has a colored protective cover,Student Center,2026-08-29,student493@example.com
+L494,Wallet,School Supplies,Has a small scratch on the side,Student Center,2026-07-01,student494@example.com
+L495,Umbrella,School Supplies,Black with a silver logo,Dining Hall,2026-10-02,student495@example.com
+L496,Sweater,Personal Items,Found near a seating area,Student Center,2026-09-08,student496@example.com
+L497,Glasses,Clothing,Appears to be in good condition,Gym,2026-09-15,student497@example.com
+L498,Lunch Box,Personal Items,Black with a silver logo,Student Center,2026-06-07,student498@example.com
+L499,Calculator,Personal Items,Has a colored protective cover,Outdoor Seating Area,2026-06-15,student499@example.com
+L500,Calculator,Accessories,Has a small scratch on the side,Lecture Hall,2026-08-09,student500@example.com
+F052,Earbuds,Clothing,Appears to be in good condition,Parking Lot,2026-09-15,student552@example.com
+F053,Water Bottle,Electronics,Small item with visible markings,Gym,2026-07-13,student553@example.com
+F054,Lunch Box,Electronics,Has a name written on it,Library,2026-11-08,student554@example.com
+F055,Student ID,Personal Items,Has a distinctive design,Library,2026-10-22,student555@example.com
+F056,Laptop Charger,Electronics,Has a colored protective cover,Gym,2026-09-15,student556@example.com
+F057,Textbook,Accessories,Has a name written on it,Dormitory,2026-09-02,student557@example.com
+F058,Phone,Electronics,Has a small scratch on the side,Parking Lot,2026-10-03,student558@example.com
+F059,Sweater,Personal Items,Contains personal belongings,Lecture Hall,2026-09-03,student559@example.com
+F060,Laptop Charger,Electronics,Contains personal belongings,Library,2026-11-18,student560@example.com
+F061,Pencil Case,Electronics,Has a distinctive design,Outdoor Seating Area,2026-06-07,student561@example.com
+F062,Textbook,Accessories,Small item with visible markings,Parking Lot,2026-09-27,student562@example.com
+F063,Water Bottle,Clothing,Found near a seating area,Classroom,2026-07-07,student563@example.com
+F064,Calculator,Accessories,Found near a seating area,Dining Hall,2026-11-27,student564@example.com
+F065,Phone,Accessories,Black with a silver logo,Dining Hall,2026-09-19,student565@example.com
+F066,Earbuds,School Supplies,Has a small scratch on the side,Lecture Hall,2026-11-24,student566@example.com
+F067,Notebook,Accessories,Black with a silver logo,Library,2026-10-12,student567@example.com
+F068,Backpack,Personal Items,Has a distinctive design,Campus Store,2026-06-05,student568@example.com
+F069,Watch,Electronics,Has a small scratch on the side,Parking Lot,2026-06-04,student569@example.com
+F070,Textbook,Electronics,Small item with visible markings,Campus Store,2026-09-13,student570@example.com
+F071,Keys,Clothing,Has a name written on it,Classroom,2026-06-23,student571@example.com
+F072,Student ID,Electronics,Has a name written on it,Parking Lot,2026-10-10,student572@example.com
+F073,Pencil Case,Personal Items,Has a colored protective cover,Library,2026-11-02,student573@example.com
+F074,Student ID,School Supplies,Found near a seating area,Student Center,2026-11-23,student574@example.com
+F075,Lunch Box,Electronics,Has a name written on it,Gym,2026-06-12,student575@example.com
+F076,USB Drive,Personal Items,Black with a silver logo,Parking Lot,2026-10-12,student576@example.com
+F077,Jacket,Clothing,Has a colored protective cover,Parking Lot,2026-09-26,student577@example.com
+F078,Glasses,Accessories,Appears to be in good condition,Parking Lot,2026-08-08,student578@example.com
+F079,Umbrella,Electronics,Has a distinctive design,Library,2026-07-17,student579@example.com
+F080,USB Drive,Electronics,Has a distinctive design,Campus Store,2026-11-09,student580@example.com
+F081,Lunch Box,Personal Items,Found near a seating area,Classroom,2026-11-26,student581@example.com
+F082,Headphones,Accessories,Has a small scratch on the side,Student Center,2026-09-27,student582@example.com
+F083,Backpack,Electronics,Has a colored protective cover,Student Center,2026-08-20,student583@example.com
+F084,Student ID,Clothing,Has a small scratch on the side,Outdoor Seating Area,2026-08-07,student584@example.com
+F085,Backpack,Clothing,Small item with visible markings,Classroom,2026-06-26,student585@example.com
+F086,Sweater,Electronics,Black with a silver logo,Library,2026-09-07,student586@example.com
+F087,Textbook,Electronics,Has a distinctive design,Campus Store,2026-07-09,student587@example.com
+F088,Water Bottle,Clothing,Contains personal belongings,Classroom,2026-10-28,student588@example.com
+F089,Phone,Personal Items,Found near a seating area,Parking Lot,2026-11-16,student589@example.com
+F090,USB Drive,School Supplies,Contains personal belongings,Gym,2026-09-01,student590@example.com
+F091,Pencil Case,Personal Items,Contains study materials,Parking Lot,2026-11-03,student591@example.com
+F092,USB Drive,School Supplies,Has a small scratch on the side,Outdoor Seating Area,2026-07-20,student592@example.com
+F093,Keys,Personal Items,Has a distinctive design,Student Center,2026-11-19,student593@example.com
+F094,Umbrella,Personal Items,Contains personal belongings,Parking Lot,2026-06-28,student594@example.com
+F095,Phone,Personal Items,Appears to be in good condition,Classroom,2026-07-14,student595@example.com
+F096,Lunch Box,Personal Items,Contains study materials,Student Center,2026-10-23,student596@example.com
+F097,Calculator,Electronics,Contains study materials,Parking Lot,2026-10-12,student597@example.com
+F098,Glasses,Clothing,Has a colored protective cover,Student Center,2026-10-08,student598@example.com
+F099,Calculator,School Supplies,Has a colored protective cover,Library,2026-06-28,student599@example.com
+F100,Pencil Case,Clothing,Has a small scratch on the side,Campus Store,2026-11-14,student600@example.com
+F101,Backpack,Electronics,Small item with visible markings,Lecture Hall,2026-09-12,student601@example.com
+F102,Pencil Case,Electronics,Contains personal belongings,Dining Hall,2026-07-10,student602@example.com
+F103,Lunch Box,Personal Items,Contains study materials,Campus Store,2026-06-19,student603@example.com
+F104,Backpack,Clothing,Has a name written on it,Student Center,2026-07-28,student604@example.com
+F105,Keys,School Supplies,Has a distinctive design,Lecture Hall,2026-10-13,student605@example.com
+F106,Earbuds,School Supplies,Appears to be in good condition,Gym,2026-10-28,student606@example.com
+F107,Keys,Clothing,Black with a silver logo,Classroom,2026-09-14,student607@example.com
+F108,Watch,Electronics,Appears to be in good condition,Classroom,2026-07-01,student608@example.com
+F109,Earbuds,Personal Items,Has a small scratch on the side,Parking Lot,2026-06-27,student609@example.com
+F110,Textbook,Accessories,Has a colored protective cover,Student Center,2026-11-13,student610@example.com
+F111,Earbuds,Accessories,Small item with visible markings,Student Center,2026-08-05,student611@example.com
+F112,Headphones,Personal Items,Contains study materials,Lecture Hall,2026-06-15,student612@example.com
+F113,Backpack,Electronics,Black with a silver logo,Student Center,2026-06-03,student613@example.com
+F114,Umbrella,Electronics,Appears to be in good condition,Gym,2026-08-08,student614@example.com
+F115,Pencil Case,Accessories,Found near a seating area,Campus Store,2026-11-28,student615@example.com
+F116,Earbuds,Accessories,Contains personal belongings,Dormitory,2026-10-03,student616@example.com
+F117,Watch,School Supplies,Has a distinctive design,Outdoor Seating Area,2026-10-05,student617@example.com
+F118,Phone,Clothing,Contains study materials,Student Center,2026-09-08,student618@example.com
+F119,Water Bottle,Clothing,Black with a silver logo,Outdoor Seating Area,2026-09-06,student619@example.com
+F120,Pencil Case,Accessories,Has a small scratch on the side,Campus Store,2026-09-23,student620@example.com
+F121,Water Bottle,Personal Items,Contains personal belongings,Campus Store,2026-10-15,student621@example.com
+F122,Keys,Accessories,Contains study materials,Library,2026-11-16,student622@example.com
+F123,Keys,School Supplies,Black with a silver logo,Lecture Hall,2026-08-14,student623@example.com
+F124,Water Bottle,Personal Items,Has a distinctive design,Dormitory,2026-09-20,student624@example.com
+F125,Student ID,Personal Items,Contains study materials,Dormitory,2026-10-27,student625@example.com
+F126,Laptop Charger,Personal Items,Appears to be in good condition,Library,2026-09-12,student626@example.com
+F127,Textbook,Clothing,Has a name written on it,Campus Store,2026-11-09,student627@example.com
+F128,Backpack,School Supplies,Has a colored protective cover,Parking Lot,2026-06-29,student628@example.com
+F129,Watch,Accessories,Has a small scratch on the side,Campus Store,2026-10-31,student629@example.com
+F130,Keys,Clothing,Has a small scratch on the side,Student Center,2026-08-19,student630@example.com
+F131,Lunch Box,Electronics,Has a distinctive design,Dormitory,2026-08-22,student631@example.com
+F132,Watch,Clothing,Has a small scratch on the side,Campus Store,2026-07-13,student632@example.com
+F133,Laptop Charger,Personal Items,Has a colored protective cover,Outdoor Seating Area,2026-06-09,student633@example.com
+F134,Glasses,Personal Items,Has a distinctive design,Dining Hall,2026-10-28,student634@example.com
+F135,Phone,School Supplies,Has a name written on it,Dining Hall,2026-07-17,student635@example.com
+F136,Headphones,Personal Items,Black with a silver logo,Campus Store,2026-10-02,student636@example.com
+F137,Jacket,Personal Items,Has a name written on it,Student Center,2026-10-05,student637@example.com
+F138,Laptop Charger,Personal Items,Found near a seating area,Campus Store,2026-07-22,student638@example.com
+F139,Sweater,School Supplies,Contains study materials,Dining Hall,2026-11-08,student639@example.com
+F140,Calculator,Personal Items,Appears to be in good condition,Dining Hall,2026-08-20,student640@example.com
+F141,Earbuds,School Supplies,Has a distinctive design,Dormitory,2026-09-04,student641@example.com
+F142,Keys,Accessories,Has a distinctive design,Student Center,2026-08-22,student642@example.com
+F143,Lunch Box,School Supplies,Small item with visible markings,Dormitory,2026-10-18,student643@example.com
+F144,USB Drive,Accessories,Contains personal belongings,Lecture Hall,2026-11-09,student644@example.com
+F145,Earbuds,Electronics,Found near a seating area,Gym,2026-07-27,student645@example.com
+F146,Keys,Accessories,Contains personal belongings,Parking Lot,2026-07-15,student646@example.com
+F147,Pencil Case,Accessories,Has a name written on it,Outdoor Seating Area,2026-06-03,student647@example.com
+F148,Keys,Electronics,Has a colored protective cover,Dormitory,2026-11-25,student648@example.com
+F149,Backpack,Accessories,Has a colored protective cover,Campus Store,2026-10-07,student649@example.com
+F150,Sweater,School Supplies,Contains study materials,Campus Store,2026-10-26,student650@example.com
+F151,Keys,Electronics,Black with a silver logo,Dormitory,2026-07-25,student651@example.com
+F152,Lunch Box,Electronics,Small item with visible markings,Student Center,2026-08-31,student652@example.com
+F153,Phone,School Supplies,Has a distinctive design,Lecture Hall,2026-10-09,student653@example.com
+F154,Laptop Charger,Clothing,Small item with visible markings,Outdoor Seating Area,2026-08-30,student654@example.com
+F155,Laptop Charger,Accessories,Found near a seating area,Student Center,2026-08-08,student655@example.com
+F156,Calculator,Clothing,Found near a seating area,Outdoor Seating Area,2026-09-21,student656@example.com
+F157,Umbrella,Clothing,Small item with visible markings,Lecture Hall,2026-06-28,student657@example.com
+F158,Sweater,Electronics,Contains personal belongings,Classroom,2026-09-26,student658@example.com
+F159,Phone,Personal Items,Small item with visible markings,Student Center,2026-07-15,student659@example.com
+F160,Student ID,Accessories,Has a small scratch on the side,Outdoor Seating Area,2026-09-22,student660@example.com
+F161,Lunch Box,Clothing,Appears to be in good condition,Lecture Hall,2026-07-31,student661@example.com
+F162,Jacket,Accessories,Has a small scratch on the side,Library,2026-08-05,student662@example.com
+F163,Student ID,Accessories,Has a small scratch on the side,Dining Hall,2026-09-12,student663@example.com
+F164,Laptop Charger,Clothing,Has a distinctive design,Dormitory,2026-06-20,student664@example.com
+F165,Glasses,School Supplies,Black with a silver logo,Campus Store,2026-10-03,student665@example.com
+F166,Notebook,Clothing,Has a small scratch on the side,Student Center,2026-10-19,student666@example.com
+F167,Pencil Case,Accessories,Has a distinctive design,Classroom,2026-10-30,student667@example.com
+F168,Umbrella,Accessories,Has a small scratch on the side,Dormitory,2026-10-23,student668@example.com
+F169,Earbuds,School Supplies,Small item with visible markings,Outdoor Seating Area,2026-11-21,student669@example.com
+F170,Earbuds,Clothing,Has a distinctive design,Gym,2026-07-23,student670@example.com
+F171,Water Bottle,Clothing,Contains personal belongings,Gym,2026-10-11,student671@example.com
+F172,Pencil Case,Personal Items,Contains study materials,Gym,2026-07-22,student672@example.com
+F173,Textbook,Personal Items,Found near a seating area,Campus Store,2026-06-28,student673@example.com
+F174,Headphones,Clothing,Appears to be in good condition,Dining Hall,2026-08-29,student674@example.com
+F175,Earbuds,School Supplies,Has a small scratch on the side,Library,2026-06-03,student675@example.com
+F176,Water Bottle,School Supplies,Has a small scratch on the side,Gym,2026-08-07,student676@example.com
+F177,Earbuds,Personal Items,Has a small scratch on the side,Classroom,2026-10-04,student677@example.com
+F178,Headphones,Accessories,Black with a silver logo,Classroom,2026-06-08,student678@example.com
+F179,USB Drive,Personal Items,Has a colored protective cover,Student Center,2026-10-07,student679@example.com
+F180,Wallet,Electronics,Small item with visible markings,Dining Hall,2026-08-14,student680@example.com
+F181,Pencil Case,Accessories,Has a colored protective cover,Lecture Hall,2026-06-14,student681@example.com
+F182,Phone,Accessories,Small item with visible markings,Student Center,2026-10-15,student682@example.com
+F183,Earbuds,Electronics,Has a name written on it,Dining Hall,2026-06-23,student683@example.com
+F184,Watch,Personal Items,Found near a seating area,Student Center,2026-07-22,student684@example.com
+F185,Pencil Case,Accessories,Small item with visible markings,Gym,2026-09-19,student685@example.com
+F186,Student ID,School Supplies,Found near a seating area,Parking Lot,2026-08-13,student686@example.com
+F187,Earbuds,Personal Items,Contains personal belongings,Gym,2026-09-29,student687@example.com
+F188,Jacket,Accessories,Appears to be in good condition,Student Center,2026-07-23,student688@example.com
+F189,Wallet,Clothing,Black with a silver logo,Classroom,2026-11-19,student689@example.com
+F190,Watch,Electronics,Appears to be in good condition,Gym,2026-10-09,student690@example.com
+F191,Laptop Charger,Clothing,Has a small scratch on the side,Classroom,2026-09-26,student691@example.com
+F192,Notebook,Personal Items,Has a name written on it,Classroom,2026-08-15,student692@example.com
+F193,Laptop Charger,Clothing,Has a distinctive design,Classroom,2026-08-13,student693@example.com
+F194,Jacket,Accessories,Has a colored protective cover,Parking Lot,2026-08-23,student694@example.com
+F195,Glasses,Personal Items,Has a small scratch on the side,Classroom,2026-09-18,student695@example.com
+F196,Headphones,Personal Items,Black with a silver logo,Classroom,2026-07-14,student696@example.com
+F197,Jacket,Personal Items,Has a colored protective cover,Dining Hall,2026-11-08,student697@example.com
+F198,Glasses,Accessories,Has a name written on it,Dormitory,2026-07-08,student698@example.com
+F199,Calculator,Clothing,Has a name written on it,Parking Lot,2026-07-24,student699@example.com
+F200,Wallet,School Supplies,Has a small scratch on the side,Campus Store,2026-10-04,student700@example.com
+F201,Student ID,Personal Items,Small item with visible markings,Dormitory,2026-06-13,student701@example.com
+F202,Student ID,Accessories,Found near a seating area,Dormitory,2026-10-15,student702@example.com
+F203,Textbook,School Supplies,Black with a silver logo,Gym,2026-10-10,student703@example.com
+F204,Jacket,Clothing,Found near a seating area,Parking Lot,2026-08-07,student704@example.com
+F205,Backpack,School Supplies,Black with a silver logo,Parking Lot,2026-07-21,student705@example.com
+F206,Lunch Box,Clothing,Small item with visible markings,Student Center,2026-09-25,student706@example.com
+F207,Lunch Box,Electronics,Small item with visible markings,Library,2026-07-27,student707@example.com
+F208,Keys,Accessories,Has a small scratch on the side,Dining Hall,2026-07-06,student708@example.com
+F209,Student ID,Accessories,Has a colored protective cover,Dining Hall,2026-08-16,student709@example.com
+F210,Lunch Box,Accessories,Has a colored protective cover,Gym,2026-10-31,student710@example.com
+F211,Textbook,Personal Items,Has a small scratch on the side,Lecture Hall,2026-11-05,student711@example.com
+F212,Phone,Electronics,Has a colored protective cover,Campus Store,2026-08-31,student712@example.com
+F213,Lunch Box,Personal Items,Has a distinctive design,Dining Hall,2026-07-23,student713@example.com
+F214,Calculator,Clothing,Has a name written on it,Lecture Hall,2026-09-13,student714@example.com
+F215,Student ID,Electronics,Appears to be in good condition,Campus Store,2026-07-23,student715@example.com
+F216,Laptop Charger,Personal Items,Small item with visible markings,Gym,2026-09-01,student716@example.com
+F217,Sweater,School Supplies,Black with a silver logo,Parking Lot,2026-11-27,student717@example.com
+F218,Glasses,Personal Items,Has a distinctive design,Gym,2026-10-28,student718@example.com
+F219,Phone,School Supplies,Has a distinctive design,Library,2026-07-17,student719@example.com
+F220,Umbrella,School Supplies,Found near a seating area,Dormitory,2026-11-14,student720@example.com
+F221,Laptop Charger,Electronics,Black with a silver logo,Library,2026-07-07,student721@example.com
+F222,Calculator,Clothing,Contains personal belongings,Dormitory,2026-10-25,student722@example.com
+F223,Notebook,School Supplies,Black with a silver logo,Library,2026-10-07,student723@example.com
+F224,Backpack,Personal Items,Has a name written on it,Library,2026-11-01,student724@example.com
+F225,Phone,School Supplies,Found near a seating area,Lecture Hall,2026-06-27,student725@example.com
+F226,Glasses,School Supplies,Has a distinctive design,Parking Lot,2026-11-10,student726@example.com
+F227,USB Drive,Clothing,Small item with visible markings,Dining Hall,2026-09-29,student727@example.com
+F228,Umbrella,Electronics,Contains personal belongings,Student Center,2026-07-19,student728@example.com
+F229,Laptop Charger,Clothing,Has a small scratch on the side,Dormitory,2026-11-21,student729@example.com
+F230,Textbook,Electronics,Has a name written on it,Student Center,2026-09-12,student730@example.com
+F231,Wallet,Personal Items,Found near a seating area,Parking Lot,2026-09-08,student731@example.com
+F232,Sweater,Accessories,Contains personal belongings,Dormitory,2026-11-09,student732@example.com
+F233,Textbook,Electronics,Has a distinctive design,Library,2026-10-02,student733@example.com
+F234,Pencil Case,Clothing,Appears to be in good condition,Campus Store,2026-11-23,student734@example.com
+F235,Textbook,Clothing,Has a small scratch on the side,Campus Store,2026-10-14,student735@example.com
+F236,Phone,Personal Items,Small item with visible markings,Lecture Hall,2026-07-03,student736@example.com
+F237,Headphones,Personal Items,Has a small scratch on the side,Campus Store,2026-11-04,student737@example.com
+F238,Calculator,Accessories,Contains study materials,Outdoor Seating Area,2026-08-20,student738@example.com
+F239,Keys,School Supplies,Black with a silver logo,Classroom,2026-07-26,student739@example.com
+F240,Lunch Box,School Supplies,Contains study materials,Campus Store,2026-08-02,student740@example.com
+F241,Umbrella,Personal Items,Appears to be in good condition,Classroom,2026-09-07,student741@example.com
+F242,Sweater,Clothing,Has a small scratch on the side,Dining Hall,2026-09-12,student742@example.com
+F243,Textbook,Clothing,Has a small scratch on the side,Dormitory,2026-08-21,student743@example.com
+F244,Water Bottle,School Supplies,Small item with visible markings,Classroom,2026-06-05,student744@example.com
+F245,Textbook,Personal Items,Small item with visible markings,Outdoor Seating Area,2026-09-07,student745@example.com
+F246,Water Bottle,Accessories,Contains personal belongings,Library,2026-11-24,student746@example.com
+F247,Watch,Accessories,Contains study materials,Lecture Hall,2026-06-23,student747@example.com
+F248,Earbuds,School Supplies,Black with a silver logo,Parking Lot,2026-07-17,student748@example.com
+F249,Textbook,Personal Items,Has a small scratch on the side,Campus Store,2026-11-10,student749@example.com
+F250,Jacket,Accessories,Has a small scratch on the side,Outdoor Seating Area,2026-08-11,student750@example.com
+F251,Umbrella,Accessories,Black with a silver logo,Library,2026-09-16,student751@example.com
+F252,Student ID,School Supplies,Has a name written on it,Dormitory,2026-09-01,student752@example.com
+F253,Jacket,School Supplies,Appears to be in good condition,Campus Store,2026-09-07,student753@example.com
+F254,Headphones,School Supplies,Found near a seating area,Classroom,2026-09-06,student754@example.com
+F255,Umbrella,Electronics,Has a small scratch on the side,Outdoor Seating Area,2026-07-11,student755@example.com
+F256,Pencil Case,Clothing,Has a name written on it,Parking Lot,2026-06-29,student756@example.com
+F257,Glasses,Electronics,Contains study materials,Lecture Hall,2026-09-04,student757@example.com
+F258,Student ID,Electronics,Found near a seating area,Lecture Hall,2026-09-17,student758@example.com
+F259,Textbook,Electronics,Black with a silver logo,Classroom,2026-10-16,student759@example.com
+F260,Textbook,Accessories,Black with a silver logo,Library,2026-07-02,student760@example.com
+F261,Sweater,Accessories,Small item with visible markings,Library,2026-09-19,student761@example.com
+F262,Water Bottle,Accessories,Small item with visible markings,Outdoor Seating Area,2026-10-18,student762@example.com
+F263,Earbuds,Clothing,Contains personal belongings,Dormitory,2026-10-14,student763@example.com
+F264,Textbook,Accessories,Black with a silver logo,Lecture Hall,2026-09-01,student764@example.com
+F265,USB Drive,Accessories,Black with a silver logo,Student Center,2026-07-20,student765@example.com
+F266,Umbrella,Personal Items,Contains study materials,Dormitory,2026-10-21,student766@example.com
+F267,Calculator,Clothing,Small item with visible markings,Gym,2026-09-05,student767@example.com
+F268,Notebook,Personal Items,Has a colored protective cover,Dining Hall,2026-09-10,student768@example.com
+F269,Water Bottle,Accessories,Has a small scratch on the side,Gym,2026-11-21,student769@example.com
+F270,Lunch Box,Personal Items,Contains personal belongings,Classroom,2026-07-11,student770@example.com
+F271,Textbook,Clothing,Black with a silver logo,Library,2026-10-24,student771@example.com
+F272,Sweater,Personal Items,Appears to be in good condition,Dining Hall,2026-06-04,student772@example.com
+F273,Jacket,School Supplies,Contains personal belongings,Gym,2026-09-03,student773@example.com
+F274,Earbuds,School Supplies,Contains personal belongings,Dining Hall,2026-08-12,student774@example.com
+F275,Glasses,School Supplies,Has a colored protective cover,Student Center,2026-10-24,student775@example.com
+F276,Watch,School Supplies,Contains personal belongings,Dining Hall,2026-08-17,student776@example.com
+F277,Phone,Clothing,Has a small scratch on the side,Parking Lot,2026-11-29,student777@example.com
+F278,Student ID,Personal Items,Has a small scratch on the side,Student Center,2026-07-06,student778@example.com
+F279,Jacket,School Supplies,Has a colored protective cover,Lecture Hall,2026-10-21,student779@example.com
+F280,Umbrella,Accessories,Has a small scratch on the side,Dormitory,2026-06-03,student780@example.com
+F281,Lunch Box,Personal Items,Has a distinctive design,Dormitory,2026-08-19,student781@example.com
+F282,Glasses,Accessories,Small item with visible markings,Lecture Hall,2026-07-12,student782@example.com
+F283,Lunch Box,School Supplies,Contains study materials,Dining Hall,2026-10-01,student783@example.com
+F284,Lunch Box,School Supplies,Has a name written on it,Library,2026-06-22,student784@example.com
+F285,Phone,School Supplies,Contains personal belongings,Parking Lot,2026-10-20,student785@example.com
+F286,Textbook,Clothing,Contains study materials,Classroom,2026-06-16,student786@example.com
+F287,Glasses,Accessories,Appears to be in good condition,Library,2026-09-28,student787@example.com
+F288,Student ID,School Supplies,Has a name written on it,Library,2026-09-24,student788@example.com
+F289,Glasses,School Supplies,Black with a silver logo,Gym,2026-10-20,student789@example.com
+F290,Notebook,Personal Items,Has a name written on it,Library,2026-06-20,student790@example.com
+F291,Phone,Electronics,Has a colored protective cover,Library,2026-07-18,student791@example.com
+F292,Pencil Case,Electronics,Found near a seating area,Lecture Hall,2026-08-13,student792@example.com
+F293,Laptop Charger,School Supplies,Has a small scratch on the side,Dormitory,2026-06-15,student793@example.com
+F294,Sweater,School Supplies,Appears to be in good condition,Dining Hall,2026-08-05,student794@example.com
+F295,Headphones,Electronics,Appears to be in good condition,Student Center,2026-10-30,student795@example.com
+F296,Phone,Clothing,Contains study materials,Dormitory,2026-08-15,student796@example.com
+F297,Pencil Case,School Supplies,Has a distinctive design,Dining Hall,2026-11-11,student797@example.com
+F298,Headphones,School Supplies,Small item with visible markings,Parking Lot,2026-09-05,student798@example.com
+F299,Water Bottle,Personal Items,Contains study materials,Classroom,2026-08-12,student799@example.com
+F300,Watch,School Supplies,Contains study materials,Student Center,2026-06-25,student800@example.com
+F301,Water Bottle,Electronics,Small item with visible markings,Dining Hall,2026-11-09,student801@example.com
+F302,Umbrella,Electronics,Appears to be in good condition,Lecture Hall,2026-08-14,student802@example.com
+F303,Wallet,Accessories,Has a name written on it,Dining Hall,2026-06-12,student803@example.com
+F304,Textbook,Personal Items,Contains study materials,Gym,2026-08-03,student804@example.com
+F305,Laptop Charger,Clothing,Small item with visible markings,Campus Store,2026-10-16,student805@example.com
+F306,Sweater,Accessories,Has a small scratch on the side,Dormitory,2026-10-18,student806@example.com
+F307,Backpack,School Supplies,Found near a seating area,Dining Hall,2026-09-21,student807@example.com
+F308,Sweater,School Supplies,Has a small scratch on the side,Campus Store,2026-07-12,student808@example.com
+F309,Jacket,Accessories,Contains study materials,Library,2026-10-13,student809@example.com
+F310,Calculator,Accessories,Has a distinctive design,Dining Hall,2026-08-19,student810@example.com
+F311,Jacket,Personal Items,Small item with visible markings,Parking Lot,2026-06-11,student811@example.com
+F312,Wallet,Accessories,Appears to be in good condition,Library,2026-10-26,student812@example.com
+F313,Student ID,Electronics,Has a distinctive design,Dormitory,2026-08-01,student813@example.com
+F314,Jacket,Personal Items,Has a colored protective cover,Parking Lot,2026-07-28,student814@example.com
+F315,USB Drive,Clothing,Has a small scratch on the side,Parking Lot,2026-08-23,student815@example.com
+F316,Keys,Electronics,Has a distinctive design,Dormitory,2026-06-30,student816@example.com
+F317,Lunch Box,School Supplies,Small item with visible markings,Campus Store,2026-11-17,student817@example.com
+F318,Headphones,Personal Items,Has a distinctive design,Classroom,2026-06-16,student818@example.com
+F319,Watch,School Supplies,Has a small scratch on the side,Student Center,2026-09-12,student819@example.com
+F320,Water Bottle,Electronics,Appears to be in good condition,Library,2026-07-13,student820@example.com
+F321,Headphones,Clothing,Has a name written on it,Lecture Hall,2026-08-08,student821@example.com
+F322,Calculator,Clothing,Contains personal belongings,Library,2026-11-06,student822@example.com
+F323,Textbook,Accessories,Has a name written on it,Classroom,2026-11-14,student823@example.com
+F324,Lunch Box,Personal Items,Appears to be in good condition,Library,2026-10-31,student824@example.com
+F325,Notebook,School Supplies,Contains study materials,Campus Store,2026-09-28,student825@example.com
+F326,Jacket,Electronics,Appears to be in good condition,Lecture Hall,2026-09-22,student826@example.com
+F327,Student ID,Accessories,Found near a seating area,Lecture Hall,2026-11-09,student827@example.com
+F328,Calculator,Accessories,Appears to be in good condition,Lecture Hall,2026-07-25,student828@example.com
+F329,USB Drive,School Supplies,Found near a seating area,Library,2026-10-07,student829@example.com
+F330,Textbook,School Supplies,Has a small scratch on the side,Library,2026-11-09,student830@example.com
+F331,Wallet,Clothing,Has a name written on it,Dining Hall,2026-11-29,student831@example.com
+F332,Pencil Case,Accessories,Found near a seating area,Lecture Hall,2026-10-31,student832@example.com
+F333,Backpack,Clothing,Has a name written on it,Dining Hall,2026-10-07,student833@example.com
+F334,Wallet,Clothing,Black with a silver logo,Gym,2026-11-08,student834@example.com
+F335,Glasses,Clothing,Has a colored protective cover,Classroom,2026-07-15,student835@example.com
+F336,Phone,School Supplies,Contains personal belongings,Dormitory,2026-11-05,student836@example.com
+F337,Sweater,Clothing,Has a name written on it,Library,2026-10-10,student837@example.com
+F338,Umbrella,Personal Items,Has a small scratch on the side,Outdoor Seating Area,2026-11-13,student838@example.com
+F339,Phone,School Supplies,Has a small scratch on the side,Library,2026-06-12,student839@example.com
+F340,Keys,Clothing,Has a small scratch on the side,Dining Hall,2026-08-18,student840@example.com
+F341,Phone,Personal Items,Has a colored protective cover,Library,2026-10-08,student841@example.com
+F342,Pencil Case,Clothing,Black with a silver logo,Student Center,2026-10-05,student842@example.com
+F343,Pencil Case,Clothing,Found near a seating area,Classroom,2026-06-09,student843@example.com
+F344,Jacket,Accessories,Contains personal belongings,Lecture Hall,2026-10-04,student844@example.com
+F345,Umbrella,Accessories,Has a distinctive design,Campus Store,2026-07-03,student845@example.com
+F346,Glasses,Clothing,Contains personal belongings,Library,2026-09-11,student846@example.com
+F347,Student ID,Accessories,Appears to be in good condition,Lecture Hall,2026-06-20,student847@example.com
+F348,Keys,School Supplies,Has a small scratch on the side,Classroom,2026-08-23,student848@example.com
+F349,Keys,Accessories,Contains study materials,Parking Lot,2026-10-25,student849@example.com
+F350,Headphones,Personal Items,Found near a seating area,Student Center,2026-08-26,student850@example.com
+F351,Pencil Case,Personal Items,Has a distinctive design,Dormitory,2026-06-07,student851@example.com
+F352,Glasses,Electronics,Black with a silver logo,Campus Store,2026-06-27,student852@example.com
+F353,Glasses,School Supplies,Small item with visible markings,Library,2026-07-07,student853@example.com
+F354,Backpack,Clothing,Has a name written on it,Campus Store,2026-09-02,student854@example.com
+F355,Headphones,Accessories,Found near a seating area,Library,2026-07-06,student855@example.com
+F356,Sweater,Electronics,Contains study materials,Classroom,2026-10-04,student856@example.com
+F357,Notebook,School Supplies,Appears to be in good condition,Library,2026-10-07,student857@example.com
+F358,Wallet,School Supplies,Small item with visible markings,Campus Store,2026-09-04,student858@example.com
+F359,Pencil Case,Electronics,Contains study materials,Outdoor Seating Area,2026-07-26,student859@example.com
+F360,USB Drive,Personal Items,Has a distinctive design,Dining Hall,2026-07-19,student860@example.com
+F361,Textbook,Personal Items,Has a small scratch on the side,Dormitory,2026-08-01,student861@example.com
+F362,Sweater,Clothing,Found near a seating area,Library,2026-10-20,student862@example.com
+F363,Calculator,Personal Items,Has a colored protective cover,Gym,2026-07-18,student863@example.com
+F364,Jacket,Clothing,Contains personal belongings,Lecture Hall,2026-06-30,student864@example.com
+F365,Lunch Box,Clothing,Contains study materials,Student Center,2026-06-12,student865@example.com
+F366,Glasses,Electronics,Has a colored protective cover,Dining Hall,2026-06-19,student866@example.com
+F367,Water Bottle,School Supplies,Has a small scratch on the side,Dining Hall,2026-11-26,student867@example.com
+F368,Sweater,Clothing,Black with a silver logo,Classroom,2026-08-02,student868@example.com
+F369,Wallet,Accessories,Found near a seating area,Gym,2026-08-31,student869@example.com
+F370,Keys,Clothing,Has a distinctive design,Classroom,2026-09-14,student870@example.com
+F371,Keys,Personal Items,Contains study materials,Lecture Hall,2026-11-01,student871@example.com
+F372,Keys,Personal Items,Has a small scratch on the side,Campus Store,2026-08-07,student872@example.com
+F373,Jacket,Personal Items,Has a colored protective cover,Parking Lot,2026-11-11,student873@example.com
+F374,Phone,Clothing,Has a small scratch on the side,Gym,2026-07-08,student874@example.com
+F375,Umbrella,Personal Items,Has a name written on it,Classroom,2026-11-21,student875@example.com
+F376,Lunch Box,Personal Items,Small item with visible markings,Lecture Hall,2026-10-29,student876@example.com
+F377,Lunch Box,Personal Items,Black with a silver logo,Dining Hall,2026-07-09,student877@example.com
+F378,Phone,Electronics,Has a small scratch on the side,Outdoor Seating Area,2026-11-09,student878@example.com
+F379,Lunch Box,Accessories,Contains personal belongings,Parking Lot,2026-08-05,student879@example.com
+F380,Headphones,Personal Items,Black with a silver logo,Parking Lot,2026-09-10,student880@example.com
+F381,Earbuds,Electronics,Small item with visible markings,Library,2026-11-25,student881@example.com
+F382,Laptop Charger,Electronics,Appears to be in good condition,Outdoor Seating Area,2026-09-04,student882@example.com
+F383,Textbook,School Supplies,Contains study materials,Dormitory,2026-08-30,student883@example.com
+F384,Textbook,Personal Items,Small item with visible markings,Lecture Hall,2026-08-10,student884@example.com
+F385,Pencil Case,School Supplies,Small item with visible markings,Classroom,2026-06-21,student885@example.com
+F386,Water Bottle,School Supplies,Found near a seating area,Parking Lot,2026-06-18,student886@example.com
+F387,Calculator,Clothing,Found near a seating area,Dining Hall,2026-08-25,student887@example.com
+F388,Headphones,Electronics,Appears to be in good condition,Campus Store,2026-11-29,student888@example.com
+F389,Pencil Case,Electronics,Contains study materials,Parking Lot,2026-10-16,student889@example.com
+F390,Textbook,Electronics,Has a name written on it,Classroom,2026-08-14,student890@example.com
+F391,Phone,Accessories,Has a colored protective cover,Parking Lot,2026-11-26,student891@example.com
+F392,Sweater,Clothing,Found near a seating area,Dormitory,2026-08-25,student892@example.com
+F393,Laptop Charger,Personal Items,Contains personal belongings,Dining Hall,2026-09-02,student893@example.com
+F394,Wallet,Personal Items,Has a small scratch on the side,Library,2026-11-04,student894@example.com
+F395,USB Drive,School Supplies,Has a name written on it,Student Center,2026-11-24,student895@example.com
+F396,Headphones,Clothing,Appears to be in good condition,Dormitory,2026-08-30,student896@example.com
+F397,Notebook,Electronics,Has a distinctive design,Gym,2026-08-24,student897@example.com
+F398,Sweater,Electronics,Found near a seating area,Gym,2026-09-23,student898@example.com
+F399,Water Bottle,Accessories,Has a small scratch on the side,Dormitory,2026-08-16,student899@example.com
+F400,Jacket,Accessories,Black with a silver logo,Parking Lot,2026-06-30,student900@example.com
+F401,Watch,School Supplies,Has a colored protective cover,Student Center,2026-09-11,student901@example.com
+F402,Calculator,School Supplies,Black with a silver logo,Dormitory,2026-06-12,student902@example.com
+F403,Notebook,Clothing,Contains study materials,Dormitory,2026-09-23,student903@example.com
+F404,Calculator,Accessories,Appears to be in good condition,Student Center,2026-10-23,student904@example.com
+F405,Pencil Case,Electronics,Has a colored protective cover,Dormitory,2026-11-26,student905@example.com
+F406,Water Bottle,Electronics,Small item with visible markings,Lecture Hall,2026-06-04,student906@example.com
+F407,Textbook,School Supplies,Has a distinctive design,Outdoor Seating Area,2026-07-12,student907@example.com
+F408,Water Bottle,Accessories,Has a name written on it,Parking Lot,2026-10-14,student908@example.com
+F409,USB Drive,Electronics,Black with a silver logo,Gym,2026-08-20,student909@example.com
+F410,Keys,Clothing,Found near a seating area,Student Center,2026-09-17,student910@example.com
+F411,Notebook,School Supplies,Has a name written on it,Classroom,2026-07-20,student911@example.com
+F412,Glasses,Personal Items,Contains study materials,Campus Store,2026-10-21,student912@example.com
+F413,Backpack,Electronics,Has a small scratch on the side,Student Center,2026-10-07,student913@example.com
+F414,Notebook,Personal Items,Appears to be in good condition,Dining Hall,2026-06-20,student914@example.com
+F415,Sweater,Accessories,Has a name written on it,Gym,2026-11-08,student915@example.com
+F416,Headphones,Clothing,Has a colored protective cover,Lecture Hall,2026-06-16,student916@example.com
+F417,Notebook,Clothing,Has a distinctive design,Library,2026-08-12,student917@example.com
+F418,USB Drive,Clothing,Black with a silver logo,Outdoor Seating Area,2026-10-16,student918@example.com
+F419,Water Bottle,Personal Items,Has a small scratch on the side,Dormitory,2026-06-21,student919@example.com
+F420,Watch,School Supplies,Has a name written on it,Dormitory,2026-08-14,student920@example.com
+F421,Phone,School Supplies,Appears to be in good condition,Gym,2026-06-03,student921@example.com
+F422,Backpack,Accessories,Has a distinctive design,Lecture Hall,2026-08-06,student922@example.com
+F423,Pencil Case,Accessories,Found near a seating area,Gym,2026-09-18,student923@example.com
+F424,Wallet,Accessories,Contains personal belongings,Dining Hall,2026-07-25,student924@example.com
+F425,Pencil Case,School Supplies,Contains study materials,Outdoor Seating Area,2026-11-06,student925@example.com
+F426,Laptop Charger,School Supplies,Has a colored protective cover,Lecture Hall,2026-10-26,student926@example.com
+F427,Phone,Electronics,Has a distinctive design,Classroom,2026-07-09,student927@example.com
+F428,Jacket,Accessories,Found near a seating area,Lecture Hall,2026-10-04,student928@example.com
+F429,Umbrella,Personal Items,Has a small scratch on the side,Parking Lot,2026-10-28,student929@example.com
+F430,Notebook,Clothing,Has a colored protective cover,Lecture Hall,2026-07-13,student930@example.com
+F431,Jacket,Personal Items,Has a name written on it,Campus Store,2026-07-16,student931@example.com
+F432,Water Bottle,School Supplies,Has a name written on it,Outdoor Seating Area,2026-09-12,student932@example.com
+F433,Calculator,Electronics,Has a colored protective cover,Campus Store,2026-10-22,student933@example.com
+F434,Umbrella,Personal Items,Found near a seating area,Parking Lot,2026-09-12,student934@example.com
+F435,Wallet,Accessories,Has a name written on it,Outdoor Seating Area,2026-09-07,student935@example.com
+F436,Water Bottle,Clothing,Contains study materials,Student Center,2026-10-04,student936@example.com
+F437,Headphones,Personal Items,Has a small scratch on the side,Outdoor Seating Area,2026-09-17,student937@example.com
+F438,Lunch Box,School Supplies,Found near a seating area,Student Center,2026-10-20,student938@example.com
+F439,Student ID,Electronics,Contains study materials,Parking Lot,2026-09-12,student939@example.com
+F440,Pencil Case,School Supplies,Has a distinctive design,Gym,2026-11-10,student940@example.com
+F441,Umbrella,Personal Items,Has a name written on it,Dining Hall,2026-09-06,student941@example.com
+F442,Wallet,Accessories,Has a colored protective cover,Lecture Hall,2026-10-20,student942@example.com
+F443,Calculator,Clothing,Found near a seating area,Lecture Hall,2026-06-29,student943@example.com
+F444,Lunch Box,Electronics,Found near a seating area,Classroom,2026-08-29,student944@example.com
+F445,Phone,School Supplies,Has a name written on it,Student Center,2026-10-12,student945@example.com
+F446,Sweater,Accessories,Small item with visible markings,Lecture Hall,2026-06-27,student946@example.com
+F447,Backpack,Personal Items,Found near a seating area,Classroom,2026-09-04,student947@example.com
+F448,Notebook,Electronics,Found near a seating area,Gym,2026-06-25,student948@example.com
+F449,Notebook,School Supplies,Has a colored protective cover,Dormitory,2026-07-04,student949@example.com
+F450,Watch,Clothing,Contains personal belongings,Classroom,2026-08-29,student950@example.com
+F451,Laptop Charger,Clothing,Has a distinctive design,Dining Hall,2026-10-24,student951@example.com
+F452,Watch,Accessories,Has a distinctive design,Parking Lot,2026-10-08,student952@example.com
+F453,Keys,Electronics,Has a small scratch on the side,Lecture Hall,2026-11-12,student953@example.com
+F454,Wallet,Clothing,Has a colored protective cover,Classroom,2026-09-02,student954@example.com
+F455,Headphones,School Supplies,Appears to be in good condition,Campus Store,2026-09-27,student955@example.com
+F456,Phone,Accessories,Small item with visible markings,Parking Lot,2026-10-25,student956@example.com
+F457,Student ID,Accessories,Has a small scratch on the side,Dining Hall,2026-06-06,student957@example.com
+F458,Sweater,Accessories,Contains personal belongings,Dining Hall,2026-08-29,student958@example.com
+F459,Earbuds,Personal Items,Has a distinctive design,Dining Hall,2026-06-22,student959@example.com
+F460,Notebook,School Supplies,Found near a seating area,Student Center,2026-06-14,student960@example.com
+F461,Backpack,Clothing,Contains personal belongings,Library,2026-09-01,student961@example.com
+F462,Jacket,School Supplies,Has a colored protective cover,Outdoor Seating Area,2026-10-18,student962@example.com
+F463,Sweater,Electronics,Contains study materials,Outdoor Seating Area,2026-10-29,student963@example.com
+F464,Keys,Accessories,Has a small scratch on the side,Library,2026-11-11,student964@example.com
+F465,Earbuds,Clothing,Has a colored protective cover,Campus Store,2026-07-26,student965@example.com
+F466,Keys,Clothing,Contains study materials,Campus Store,2026-11-06,student966@example.com
+F467,Laptop Charger,Accessories,Appears to be in good condition,Dormitory,2026-08-18,student967@example.com
+F468,Laptop Charger,Personal Items,Black with a silver logo,Gym,2026-10-04,student968@example.com
+F469,Textbook,Electronics,Contains study materials,Classroom,2026-09-05,student969@example.com
+F470,Earbuds,Personal Items,Contains study materials,Gym,2026-06-20,student970@example.com
+F471,Textbook,Personal Items,Contains study materials,Dining Hall,2026-06-30,student971@example.com
+F472,Sweater,Accessories,Contains study materials,Dining Hall,2026-11-07,student972@example.com
+F473,Phone,Accessories,Has a distinctive design,Lecture Hall,2026-11-03,student973@example.com
+F474,Watch,Personal Items,Has a small scratch on the side,Dormitory,2026-07-22,student974@example.com
+F475,Sweater,Accessories,Has a name written on it,Lecture Hall,2026-11-01,student975@example.com
+F476,Glasses,Clothing,Contains personal belongings,Parking Lot,2026-10-19,student976@example.com
+F477,Calculator,Clothing,Contains personal belongings,Dining Hall,2026-06-19,student977@example.com
+F478,Textbook,Personal Items,Has a distinctive design,Campus Store,2026-06-13,student978@example.com
+F479,USB Drive,Personal Items,Has a distinctive design,Gym,2026-09-10,student979@example.com
+F480,Glasses,Clothing,Found near a seating area,Outdoor Seating Area,2026-08-14,student980@example.com
+F481,Lunch Box,School Supplies,Found near a seating area,Library,2026-09-04,student981@example.com
+F482,Phone,Accessories,Contains study materials,Classroom,2026-11-29,student982@example.com
+F483,Watch,Accessories,Has a colored protective cover,Classroom,2026-08-11,student983@example.com
+F484,Laptop Charger,Accessories,Has a colored protective cover,Parking Lot,2026-10-17,student984@example.com
+F485,USB Drive,School Supplies,Black with a silver logo,Library,2026-09-02,student985@example.com
+F486,Backpack,Clothing,Has a small scratch on the side,Lecture Hall,2026-10-04,student986@example.com
+F487,Student ID,Accessories,Has a colored protective cover,Library,2026-10-30,student987@example.com
+F488,Backpack,School Supplies,Appears to be in good condition,Dining Hall,2026-09-27,student988@example.com
+F489,Headphones,Clothing,Has a small scratch on the side,Campus Store,2026-10-16,student989@example.com
+F490,Backpack,Electronics,Appears to be in good condition,Lecture Hall,2026-11-06,student990@example.com
+F491,Pencil Case,Electronics,Contains personal belongings,Dormitory,2026-06-09,student991@example.com
+F492,Wallet,School Supplies,Black with a silver logo,Campus Store,2026-08-01,student992@example.com
+F493,Headphones,Electronics,Has a small scratch on the side,Library,2026-09-12,student993@example.com
+F494,Earbuds,School Supplies,Black with a silver logo,Dormitory,2026-11-08,student994@example.com
+F495,Textbook,School Supplies,Small item with visible markings,Student Center,2026-10-22,student995@example.com
+F496,Lunch Box,School Supplies,Found near a seating area,Student Center,2026-11-09,student996@example.com
+F497,Glasses,Electronics,Appears to be in good condition,Lecture Hall,2026-08-10,student997@example.com
+F498,Textbook,Clothing,Has a small scratch on the side,Parking Lot,2026-07-02,student998@example.com
+F499,Headphones,Clothing,Found near a seating area,Parking Lot,2026-09-23,student999@example.com
+F500,Watch,Accessories,Appears to be in good condition,Outdoor Seating Area,2026-09-15,student1000@example.com
