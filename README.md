@@ -2,25 +2,46 @@
 
 ## Project Overview
 
-The 5C Lost and Found System is a Java-based application designed to help students across the Claremont Colleges report, organize, and locate lost and found items.
+The 5C Lost and Found System is a Java application designed to help students across the Five Claremont Colleges organize and locate lost and found items. The system loads item reports from a CSV dataset and uses data structures to support report storage, ID-based lookup, keyword searching, and the identification of potential matches between lost and found items. Its search functionality uses an inverted index to retrieve reports containing specified keywords without scanning the entire dataset. The project also compares the performance of linear search and inverted-index search.
 
-The project aims to make it easier to identify potentially matching lost and found reports by organizing information such as item names, categories, descriptions, locations, and dates.
+## Features
 
-## Current Implementation
+- **CSV Data Loading:** Reads lost and found reports from a CSV file and creates `Report` objects.
+- **Report Management:** Stores reports and supports adding new reports while preventing duplicate IDs.
+- **ID-Based Lookup:** Uses a hash map to retrieve reports by their unique IDs.
+- **Keyword Searching:** Uses an inverted index to find reports containing all the words in a search query.
+- **Potential Match Identification:** Finds reports of the opposite type (lost or found) that share keywords with a given report.
+- **Match Ranking:** Uses a priority queue to prioritize potential matches with higher similarity scores.
+- **Search Performance Comparison:** Compares the average execution time of linear search and inverted-index search.
 
-The initial implementation includes:
+## Data Structures and Implementation
 
-- A `Report` class representing individual lost and found records.
-- Eight attributes for each report: ID, type, item name, category, description, location, date, and contact information.
-- CSV file reading using Java's `BufferedReader` and `FileReader`.
-- An `ArrayList` to store loaded reports.
-- A console interface displaying a welcome message and the total number of reports loaded.
+The project uses several data structures, each serving a different purpose:
+
+| Data Structure | Purpose |
+|---|---|
+| `ArrayList<Report>` | Stores all reports loaded into the system. |
+| `HashMap<String, Report>` | Maps report IDs to their corresponding reports for efficient lookup. |
+| `HashMap<String, HashSet<Report>>` | Implements the inverted index by mapping each searchable word to the reports containing it. |
+| `PriorityQueue<Match>` | Organizes potential matches according to their similarity scores. |
+
+### Inverted Index
+
+The inverted index is the primary data structure used for keyword searching. Instead of examining every report whenever a user enters a query, the system maps individual words to the reports containing them.
+
+Searchable words are collected from each report's item name, description, category, and location. Words are converted to lowercase and punctuation is used as a separator, allowing searches to be case-insensitive and less sensitive to punctuation.
+
+When a user enters a multi-word query, the system retrieves the posting list for each word and returns only reports that appear in every list. It begins with the smallest posting list to reduce the number of reports that need to be checked.
+
+### Potential Match Identification
+
+The system also uses the inverted index to identify possible matches between lost and found reports. It counts the number of shared searchable words between a report and other reports in the index. Reports of the same type and the report itself are excluded. The remaining candidates are ranked by the number of shared words, with the highest-scoring candidates returned first.
+
+The `Match` class represents a potential match between a lost report and a found report. It stores both reports and a similarity score. Its `compareTo` method allows higher-scoring matches to receive priority in the priority queue.
 
 ## Dataset
 
-The project currently uses a pilot dataset named `lost_found_100_records.csv`.
-
-The dataset contains 100 sample records of lost and found items across the Five Claremont Colleges:
+The project uses `lost_found_1000_records.csv`, a dataset containing 1,000 sample lost and found reports from across the Five Claremont Colleges:
 
 - Pomona College
 - Claremont McKenna College
@@ -28,40 +49,136 @@ The dataset contains 100 sample records of lost and found items across the Five 
 - Harvey Mudd College
 - Pitzer College
 
-Each record includes an item ID, report type, item name, category, description, location, date, and contact information.
+Each report contains seven fields: an ID, item name, category, description, location, date, and contact information.
 
-## Technologies
+The CSV file is included in the repository and is loaded when the application starts.
 
-- Java
-- ArrayList
-- BufferedReader
-- FileReader
-- CSV
+## Getting Started
 
-## Running the Program
+### Requirements
 
-1. Clone the repository.
-2. Ensure that `LostFoundCSV.java` and `lost_found_100_records.csv` are in the same directory.
-3. Compile the Java file:
+- Java Development Kit (JDK)
+- A terminal or Java-compatible IDE
+- Git
 
-   `javac LostFoundCSV.java`
+### Clone the Repository
 
-4. Run the program:
+```bash
+git clone https://github.com/flaviamb11/cs062---LostFoundSystem-Final-Project.git
+cd cs062---LostFoundSystem-Final-Project
+```
 
-   `java LostFoundCSV`
+### Compile the Project
 
-## Future Development
+Compile the Java source files:
 
-Planned improvements include:
+```bash
+javac *.java
+```
 
-- Searching and filtering reports.
-- Implementing a matching algorithm to identify possible lost and found item matches.
-- Ranking potential matches based on item attributes.
-- Improving CSV parsing and handling invalid or incomplete records.
-- Expanding testing with a larger dataset.
+### Run the Application
+
+Run the main class:
+
+```bash
+java LostFoundCSV
+```
+
+Make sure `lost_found_1000_records.csv` is in the same directory from which you run the program. The application reads this file when it starts.
+
+The program loads the reports, compares the performance of linear and inverted-index searches using sample queries, and prompts the user to enter a report ID to look up.
+
+## Example Usage
+
+### Running a Keyword Search
+
+The `InvertedIndex` class provides a `search` method that returns reports containing every word in a query.
+
+```java
+InvertedIndex index = new InvertedIndex();
+
+// Add reports to the index
+index.addReport(report1);
+index.addReport(report2);
+
+// Search for reports containing both words
+ArrayList<Report> results = index.search("black laptop");
+```
+
+The search is case-insensitive. For example, `"Black Laptop"` and `"black laptop"` are treated as the same query.
+
+### Adding a Report
+
+The `LostFoundCSV` class provides an `addReport` method that adds a report to the system's report list, ID lookup map, and inverted index.
+
+```java
+boolean added = system.addReport(newReport);
+```
+
+The method returns `true` if the report is successfully added and `false` if the report is invalid or its ID already exists.
+
+### Finding Potential Matches
+
+The `InvertedIndex` class provides a `findMatches` method that returns reports of the opposite type ranked by the number of shared words.
+
+```java
+ArrayList<Report> matches = index.findMatches(lostReport, 5);
+```
+
+This example requests up to five potential matches for a lost-item report.
+
+### Comparing Search Performance
+
+The application includes a method for comparing linear search with inverted-index search:
+
+```java
+system.compareSearchPerformance("black laptop");
+```
+
+The method checks that both approaches return the same reports, then measures their average execution times over repeated searches.
+
+## Testing
+
+`InvertedIndexTest.java` contains tests for the inverted index implementation. These tests help verify that reports can be added to and removed from the index and that keyword searches return the expected results.
+
+To compile the project, including the test source file:
+
+```bash
+javac *.java
+```
+
+*Add the exact command used to execute the tests once the test runner is confirmed.*
+
+## JavaDoc Documentation
+
+HTML documentation can be generated from the JavaDoc comments in the source files using:
+
+```bash
+javadoc -d docs *.java
+```
+
+After generating the documentation, open `docs/index.html` in a browser.
+
+**[View the JavaDoc Documentation](docs/index.html)**
+
+## Project Structure
+
+```text
+cs062---LostFoundSystem-Final-Project/
+│
+├── InvertedIndex.java
+├── InvertedIndexTest.java
+├── LostFoundCSV.java
+├── Match.java
+├── Report.java
+├── lost_found_1000_records.csv
+├── README.md
+└── docs/
+    └── index.html
+```
 
 ## Course
 
-CSCI062: Data Structures and Advanced Programming
+**CSCI 062: Data Structures and Advanced Programming**
 
 Final Project
