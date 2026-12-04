@@ -4,6 +4,7 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.PriorityQueue;
 import java.util.Scanner;
 
@@ -27,9 +28,14 @@ public class LostFoundCSV {
     // Scanner to read user input
     private Scanner scanner = new Scanner(System.in);
 
+    // Inverted index for efficient keyword-based searching.
+    // Maps each word to the reports containing that word.
+    private InvertedIndex invertedIndex = new InvertedIndex();
+
     /**
      * Reads reports from the CSV file and stores them
-     * as Report objects in the reports ArrayList and HashMap.
+     * in the ArrayList, HashMap, and inverted index
+     * for efficient storage, ID lookup, and keyword searching.
      */
     private void loadReports() {
         try (BufferedReader reader = new BufferedReader(
@@ -59,8 +65,14 @@ public class LostFoundCSV {
                         data[6]
                 );
 
+                // Store the report in the ArrayList for general report storage.
                 reports.add(report);
+
+                // Store the report in the HashMap for efficient ID-based lookup.
                 reportsByID.put(report.id, report);
+
+                // Add the report to the inverted index for efficient keyword searching.
+                invertedIndex.addReport(report);
             }
 
             System.out.println("Reports loaded successfully!");
@@ -77,7 +89,148 @@ public class LostFoundCSV {
      * @return the matching Report object, or null if no report is found
      */
     private Report searchByID(String id) {
-        return reportsByID.get(id.toUpperCase());
+        return reportsByID.get(id.trim().toUpperCase());
+    }
+
+    /**
+     * Searches for reports containing all the words in the query.
+     * Uses the inverted index to find matching reports efficiently.
+     *
+     * @param query the keywords entered by the user
+     * @return an ArrayList containing reports that match all query words
+     */
+    public ArrayList<Report> searchReports(String query) {
+
+        // Use the inverted index to retrieve matching reports.
+        return invertedIndex.search(query);
+    }
+
+    /**
+     * Searches all reports one by one for reports containing
+     * every word in the query.
+     *
+     * This provides a linear-search baseline for comparing
+     * the performance of the inverted index.
+     *
+     * @param query the keywords entered by the user
+     * @return an ArrayList containing matching reports
+     */
+    private ArrayList<Report> linearSearchReports(String query) {
+
+        ArrayList<Report> results = new ArrayList<>();
+
+        // Convert the query into individual words.
+        HashSet<String> queryWords = getWords(query);
+
+        if (queryWords.isEmpty()) {
+            return results;
+        }
+
+        // Examine every report in the dataset.
+        for (Report report : reports) {
+
+            // Collect all searchable words from this report.
+            HashSet<String> reportWords = new HashSet<>();
+
+            reportWords.addAll(getWords(report.itemName));
+            reportWords.addAll(getWords(report.description));
+            reportWords.addAll(getWords(report.category));
+            reportWords.addAll(getWords(report.location));
+
+            // Check whether the report contains every query word.
+            if (reportWords.containsAll(queryWords)) {
+                results.add(report);
+            }
+        }
+
+        return results;
+    }
+
+    /**
+     * Converts text into individual lowercase words.
+     *
+     * @param text the text to tokenize
+     * @return a HashSet containing the individual words
+     */
+    private HashSet<String> getWords(String text) {
+
+        HashSet<String> words = new HashSet<>();
+
+        if (text == null) {
+            return words;
+        }
+
+        String normalized = text.toLowerCase();
+
+        String[] tokens = normalized.split("[^a-z0-9]+");
+
+        for (String token : tokens) {
+            if (!token.isEmpty()) {
+                words.add(token);
+            }
+        }
+
+        return words;
+    }
+
+    /**
+     * Compares the average search time of linear search
+     * and inverted index search.
+     *
+     * @param query the keywords used for the comparison
+     */
+    public void compareSearchPerformance(String query) {
+
+        int repetitions = 1000;
+
+        // Verify that both search methods return the same reports.
+        ArrayList<Report> linearResults = linearSearchReports(query);
+        ArrayList<Report> indexResults = searchReports(query);
+
+        // Compare the results without depending on their order.
+        if (!new HashSet<>(linearResults).equals(new HashSet<>(indexResults))) {
+            System.out.println("ERROR: Search results do not match!");
+            return;
+        }
+
+        System.out.println("Both search methods returned identical results.");
+
+        // Warm up both methods before measuring execution time.
+        for (int i = 0; i < 100; i++) {
+            linearSearchReports(query);
+            searchReports(query);
+        }
+
+        // Measure linear search.
+        long linearStart = System.nanoTime();
+
+        for (int i = 0; i < repetitions; i++) {
+            linearSearchReports(query);
+        }
+
+        long linearEnd = System.nanoTime();
+
+        // Measure inverted index search.
+        long indexStart = System.nanoTime();
+
+        for (int i = 0; i < repetitions; i++) {
+            searchReports(query);
+        }
+
+        long indexEnd = System.nanoTime();
+
+        // Calculate average execution times in milliseconds.
+        double linearAverage =
+                (linearEnd - linearStart) / (double) repetitions / 1_000_000;
+
+        double indexAverage =
+                (indexEnd - indexStart) / (double) repetitions / 1_000_000;
+
+        // Display the results.
+        System.out.println("\nSearch Performance Comparison");
+        System.out.println("Query: " + query);
+        System.out.println("Linear search average: " + linearAverage + " ms");
+        System.out.println("Inverted index average: " + indexAverage + " ms");
     }
 
     /**
@@ -107,10 +260,18 @@ public class LostFoundCSV {
      * @param args command-line arguments
      */
     public static void main(String[] args) {
+
         LostFoundCSV program = new LostFoundCSV();
 
+        // Load all reports and build the inverted index.
         program.loadReports();
 
+        // Compare search performance using different queries.
+        program.compareSearchPerformance("black laptop");
+        program.compareSearchPerformance("water bottle");
+        program.compareSearchPerformance("electronics");
+
+        // Ask the user for a report ID.
         System.out.print("Enter report ID to search: ");
         String id = program.scanner.nextLine();
 
