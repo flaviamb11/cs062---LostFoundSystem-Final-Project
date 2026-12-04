@@ -69,7 +69,7 @@ public class LostFoundCSV {
                 reports.add(report);
 
                 // Store the report in the HashMap for efficient ID-based lookup.
-                reportsByID.put(report.id, report);
+                reportsByID.put(report.id.trim().toUpperCase(), report);
 
                 // Add the report to the inverted index for efficient keyword searching.
                 invertedIndex.addReport(report);
@@ -81,6 +81,40 @@ public class LostFoundCSV {
             System.out.println("Error loading CSV: " + e.getMessage());
         }
     }
+
+    /**
+     * Adds a new report to the system and updates all data structures.
+     *
+     * @param report the new report to add
+     * @return true if the report was successfully added, false otherwise
+     */
+    public boolean addReport(Report report) {
+
+        // Reject null reports and reports without an ID.
+        if (report == null || report.id == null || report.id.trim().isEmpty()) {
+            return false;
+        }
+
+        // Normalize the ID to prevent duplicate IDs with different capitalization.
+        String reportID = report.id.trim().toUpperCase();
+
+        // Do not allow two reports to have the same ID.
+        if (reportsByID.containsKey(reportID)) {
+            return false;
+        }
+
+        // Add the report to the master list.
+        reports.add(report);
+
+        // Add the report to the ID lookup map.
+        reportsByID.put(reportID, report);
+
+        // Add the report's keywords to the inverted index.
+        invertedIndex.addReport(report);
+
+        return true;
+    }
+
 
     /**
      * Searches for a report using its unique ID, ignoring letter case.
