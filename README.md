@@ -62,6 +62,6 @@ Planned improvements include:
 
 ## Course
 
-CS062: Data Structures and Advanced Programming
+CSCI062: Data Structures and Advanced Programming
 
 Final Project
