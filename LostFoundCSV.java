@@ -208,6 +208,33 @@ public class LostFoundCSV {
     }
 
     /**
+     * Collects all searchable words from a report.
+     *
+     * @param report the report to read
+     * @return a set of searchable words
+     */
+    private HashSet<String> getReportWords(Report report) {
+        HashSet<String> words = new HashSet<>();
+
+        words.addAll(getWords(report.itemName));
+        words.addAll(getWords(report.description));
+        words.addAll(getWords(report.category));
+        words.addAll(getWords(report.location));
+
+        return words;
+    }
+
+    /**
+     * Counts the number of words shared between two text fields.
+     */
+    private int countSharedWords(String first, String second) {
+        HashSet<String> firstWords = getWords(first);
+        firstWords.retainAll(getWords(second));
+
+        return firstWords.size();
+    }
+
+    /**
      * Compares the average search time of linear search
      * and inverted index search.
      *
@@ -289,6 +316,79 @@ public class LostFoundCSV {
     }
 
     /**
+     * Finds and ranks potential matches for a report.
+     *
+     * @param report the report to find matches for
+     * @param maxResults the maximum number of matches to return
+     * @return potential matches, highest score first
+     */
+    public ArrayList<Match> findRankedMatches(Report report, int maxResults) {
+
+        ArrayList<Match> rankedMatches = new ArrayList<>();
+
+        // Reject invalid input.
+        if (report == null || maxResults <= 0
+                || (!report.isLost() && !report.isFound())) {
+            return rankedMatches;
+        }
+
+        // Clear previous matches before starting a new search.
+        matches.clear();
+
+        // Retrieve potential candidates from the inverted index.
+        ArrayList<Report> candidates =
+                invertedIndex.findMatches(report, reports.size());
+
+        // Calculate a score and add each candidate to the priority queue.
+        for (Report candidate : candidates) {
+
+            double score = 0;
+
+            score += 5.0 * countSharedWords(
+                    report.itemName, candidate.itemName);
+
+            score += 3.0 * countSharedWords(
+                    report.category, candidate.category);
+
+            score += countSharedWords(
+                    report.description, candidate.description);
+
+            score += 0.25 * countSharedWords(
+                    report.location, candidate.location);
+
+            // Give an additional bonus for an exact item-name match.
+            if (report.itemName != null && candidate.itemName != null
+                    && report.itemName.trim().equalsIgnoreCase(
+                            candidate.itemName.trim())) {
+                score += 5.0;
+            }
+
+            // Penalize candidates with different categories.
+            if (report.category != null && candidate.category != null
+                    && !report.category.trim().equalsIgnoreCase(
+                            candidate.category.trim())) {
+                score -= 4.0;
+            }
+
+            // Ensure every Match stores the lost report first
+            // and the found report second.
+            if (report.isLost()) {
+                addMatch(report, candidate, score);
+            } else {
+                addMatch(candidate, report, score);
+            }
+        }
+
+        // Retrieve the highest-scoring matches first.
+        while (!matches.isEmpty() && rankedMatches.size() < maxResults) {
+            rankedMatches.add(getBestMatch());
+        }
+
+        return rankedMatches;
+    }
+
+
+    /**
      * Runs the 5C Lost and Found System.
      *
      * @param args command-line arguments
@@ -299,6 +399,21 @@ public class LostFoundCSV {
 
         // Load all reports and build the inverted index.
         program.loadReports();
+
+        // TEST: Find the five best matches for report L001.
+        Report testReport = program.searchByID("L009");
+
+        if (testReport != null) {
+            ArrayList<Match> rankedMatches =
+                    program.findRankedMatches(testReport, 5);
+
+            System.out.println("\nTop 5 Potential Matches:");
+
+            for (Match match : rankedMatches) {
+                System.out.println(match);
+                System.out.println("--------------------");
+            }
+        }    
 
         // Compare search performance using different queries.
         program.compareSearchPerformance("black laptop");
