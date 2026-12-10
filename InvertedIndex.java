@@ -28,6 +28,7 @@ public class InvertedIndex {
         for (String word : getReportWords(report)) {
             index.putIfAbsent(word, new HashSet<>());
             index.get(word).add(report);
+            
         }
     }
 
