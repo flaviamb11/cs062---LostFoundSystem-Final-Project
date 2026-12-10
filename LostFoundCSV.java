@@ -121,11 +121,12 @@ public class LostFoundCSV {
      */
     private String formatCSVField(String value) {
 
-        if (value == null) {
-            return "";
+        if (value.contains(",") || value.contains("\"")
+                || value.contains("\n")) {
+            return "\"" + value.replace("\"", "\"\"") + "\"";
         }
 
-        return "\"" + value.replace("\"", "\"\"") + "\"";
+        return value;
     }
 
     /**
@@ -602,25 +603,58 @@ public class LostFoundCSV {
         System.out.print("Enter item name: ");
         String itemName = scanner.nextLine().trim();
 
+        if (itemName.isEmpty()) {
+            System.out.println("Item name cannot be empty.");
+            return;
+        }
+
         String category = selectCategory();
 
         System.out.print("Enter description: ");
         String description = scanner.nextLine().trim();
 
+        if (description.isEmpty()) {
+            System.out.println("Description cannot be empty.");
+            return;
+        }
+
         System.out.print("Enter location: ");
         String location = scanner.nextLine().trim();
+
+        if (location.isEmpty()) {
+            System.out.println("Location cannot be empty.");
+            return;
+        }
 
         System.out.print("Enter date (YYYY-MM-DD): ");
         String date = scanner.nextLine().trim();
 
+        if (!date.matches("\\d{4}-\\d{2}-\\d{2}")) {
+            System.out.println("Invalid date format. Please use YYYY-MM-DD.");
+            return;
+        }
+
+        try {
+            java.time.LocalDate.parse(date);
+        } catch (java.time.format.DateTimeParseException e) {
+            System.out.println("Invalid date. Please enter a real calendar date.");
+            return;
+        }
+
         System.out.print("Enter contact information: ");
         String contact = scanner.nextLine().trim();
+
+        if (contact.isEmpty()) {
+            System.out.println("Contact information cannot be empty.");
+            return;
+        }
 
         String id = generateReportID(type);
 
         Report newReport = new Report(
             id, itemName, category, description,
             location, date, contact
+        
         );
 
         if (addReport(newReport)) {
