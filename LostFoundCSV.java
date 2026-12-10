@@ -1,6 +1,7 @@
 
 import java.io.BufferedReader;
 import java.io.FileReader;
+import java.io.FileWriter;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -47,22 +48,22 @@ public class LostFoundCSV {
             reader.readLine();
 
             while ((line = reader.readLine()) != null) {
-                String[] data = line.split(",", -1);
+                ArrayList<String> data = parseCSVLine(line);
 
                 // Check that each row has seven columns
-                if (data.length != 7) {
+                if (data.size() != 7) {
                     System.out.println("Skipping invalid row: " + line);
                     continue;
                 }
 
                 Report report = new Report(
-                        data[0],
-                        data[1],
-                        data[2],
-                        data[3],
-                        data[4],
-                        data[5],
-                        data[6]
+                        data.get(0),
+                        data.get(1),
+                        data.get(2),
+                        data.get(3),
+                        data.get(4),
+                        data.get(5),
+                        data.get(6)
                 );
 
                 // Store the report in the ArrayList for general report storage.
@@ -80,6 +81,93 @@ public class LostFoundCSV {
         } catch (IOException e) {
             System.out.println("Error loading CSV: " + e.getMessage());
         }
+    }
+
+    /**
+     * Saves a new report to the CSV file so it remains available
+     * when the system is run again.
+     *
+     * @param report the report to save
+     * @return true if the report was saved successfully
+     */
+    private boolean saveReportToCSV(Report report) {
+
+        try (FileWriter writer = new FileWriter(
+                "lost_found_1000_records.csv", true)) {
+
+            writer.write(
+                    formatCSVField(report.id) + ","
+                    + formatCSVField(report.itemName) + ","
+                    + formatCSVField(report.category) + ","
+                    + formatCSVField(report.description) + ","
+                    + formatCSVField(report.location) + ","
+                    + formatCSVField(report.date) + ","
+                    + formatCSVField(report.contact) + "\n"
+            );
+
+            return true;
+
+        } catch (IOException e) {
+            System.out.println("Error saving report: " + e.getMessage());
+            return false;
+        }
+    }
+
+    /**
+     * Formats a value as a valid CSV field.
+     *
+     * @param value the text to format
+     * @return the escaped CSV field
+     */
+    private String formatCSVField(String value) {
+
+        if (value == null) {
+            return "";
+        }
+
+        return "\"" + value.replace("\"", "\"\"") + "\"";
+    }
+
+    /**
+     * Splits a CSV row while preserving commas inside quoted fields.
+     *
+     * @param line the CSV row to parse
+     * @return the individual field values
+     */
+    private ArrayList<String> parseCSVLine(String line) {
+
+        ArrayList<String> fields = new ArrayList<>();
+        StringBuilder field = new StringBuilder();
+        boolean insideQuotes = false;
+
+        for (int i = 0; i < line.length(); i++) {
+
+            char current = line.charAt(i);
+
+            if (current == '"') {
+
+                // Handle escaped quotation marks.
+                if (insideQuotes && i + 1 < line.length()
+                        && line.charAt(i + 1) == '"') {
+                    field.append('"');
+                    i++;
+                } else {
+                    insideQuotes = !insideQuotes;
+                }
+
+            } else if (current == ',' && !insideQuotes) {
+
+                fields.add(field.toString());
+                field.setLength(0);
+
+            } else {
+                field.append(current);
+            }
+        }
+
+        fields.add(field.toString());
+
+        return fields;
     }
 
     /**
@@ -108,6 +196,13 @@ public class LostFoundCSV {
 
         // Add the report to the ID lookup map.
         reportsByID.put(reportID, report);
+
+        // Save the report to the CSV file.
+        if (!saveReportToCSV(report)) {
+            reports.remove(report);
+            reportsByID.remove(reportID);
+            return false;
+        }
 
         // Add the report's keywords to the inverted index.
         invertedIndex.addReport(report);
@@ -387,6 +482,155 @@ public class LostFoundCSV {
         return rankedMatches;
     }
 
+    /**
+     * Generates a unique report ID based on the report type.
+     * Lost reports use the prefix L, while found reports use F.
+     * The method finds the highest existing number for that type
+     * and increments it to generate the next ID.
+     *
+     * @param type the report type prefix (L for lost, F for found)
+     * @return the next available report ID
+     */
+    private String generateReportID(String type) {
+
+        int highestNumber = 0;
+
+        for (Report report : reports) {
+
+            if (report.id.startsWith(type)) {
+
+                int number = Integer.parseInt(report.id.substring(1));
+
+                if (number > highestNumber) {
+                    highestNumber = number;
+                }
+            }
+        }
+
+        return type + String.format("%03d", highestNumber + 1);
+    }
+
+    /**
+     * Allows the user to select an existing item category
+     * or enter a custom category.
+     *
+     * @return the selected or custom category
+     */
+    private String selectCategory() {
+
+        System.out.println("\n===== SELECT ITEM CATEGORY =====");
+        System.out.println("1. Accessories");
+        System.out.println("2. Bags");
+        System.out.println("3. Books");
+        System.out.println("4. Clothing");
+        System.out.println("5. Electronics");
+        System.out.println("6. ID Cards");
+        System.out.println("7. Keys");
+        System.out.println("8. Other");
+        System.out.println("9. Personal Items");
+        System.out.println("10. School Supplies");
+        System.out.println("11. Water Bottles");
+        System.out.println("12. Add a custom category");
+        System.out.print("Choose a category: ");
+
+        String choice = scanner.nextLine().trim();
+
+        switch (choice) {
+            case "1":
+                return "Accessories";
+            case "2":
+                return "Bags";
+            case "3":
+                return "Books";
+            case "4":
+                return "Clothing";
+            case "5":
+                return "Electronics";
+            case "6":
+                return "ID Cards";
+            case "7":
+                return "Keys";
+            case "8":
+                return "Other";
+            case "9":
+                return "Personal Items";
+            case "10":
+                return "School Supplies";
+            case "11":
+                return "Water Bottles";
+            case "12":
+                System.out.print("Enter your custom category: ");
+                String customCategory = scanner.nextLine().trim();
+
+                if (customCategory.isEmpty()) {
+                    System.out.println("Category cannot be empty. Using Other.");
+                    return "Other";
+                }
+
+                return customCategory;
+            default:
+                System.out.println("Invalid option. Using Other.");
+                return "Other";
+        }
+    }
+
+    /**
+     * Allows a user to submit a new lost or found item report.
+     * Collects the item details, generates a unique report ID,
+     * and adds the report to the system.
+     */
+    private void submitReport() {
+
+        System.out.println("\n===== SUBMIT A REPORT =====");
+        System.out.println("1. Lost item");
+        System.out.println("2. Found item");
+        System.out.print("Choose an option: ");
+
+        String choice = scanner.nextLine().trim();
+
+        String type;
+
+        if (choice.equals("1")) {
+            type = "L";
+        } else if (choice.equals("2")) {
+            type = "F";
+        } else {
+            System.out.println("Invalid option. Please choose 1 or 2.");
+            return;
+        }
+
+        System.out.print("Enter item name: ");
+        String itemName = scanner.nextLine().trim();
+
+        String category = selectCategory();
+
+        System.out.print("Enter description: ");
+        String description = scanner.nextLine().trim();
+
+        System.out.print("Enter location: ");
+        String location = scanner.nextLine().trim();
+
+        System.out.print("Enter date (YYYY-MM-DD): ");
+        String date = scanner.nextLine().trim();
+
+        System.out.print("Enter contact information: ");
+        String contact = scanner.nextLine().trim();
+
+        String id = generateReportID(type);
+
+        Report newReport = new Report(
+            id, itemName, category, description,
+            location, date, contact
+        );
+
+        if (addReport(newReport)) {
+            System.out.println("\nReport submitted successfully!");
+            System.out.println("Your report ID is: " + id);
+            System.out.println(newReport);
+        } else {
+            System.out.println("Unable to submit report.");
+        }
+    }
 
     /**
      * Runs the 5C Lost and Found System.
@@ -397,43 +641,85 @@ public class LostFoundCSV {
 
         LostFoundCSV program = new LostFoundCSV();
 
-        // Load all reports and build the inverted index.
+        // Load all reports and build the data structures.
         program.loadReports();
 
-        // TEST: Find the five best matches for report L001.
-        Report testReport = program.searchByID("L009");
+        boolean running = true;
 
-        if (testReport != null) {
-            ArrayList<Match> rankedMatches =
-                    program.findRankedMatches(testReport, 5);
+        while (running) {
 
-            System.out.println("\nTop 5 Potential Matches:");
+            System.out.println("\n===== 5C LOST AND FOUND SYSTEM =====");
+            System.out.println("1. Search by report ID");
+            System.out.println("2. Search by keywords");
+            System.out.println("3. Submit a lost or found report");
+            System.out.println("4. Exit");
+            System.out.print("Choose an option: ");
 
-            for (Match match : rankedMatches) {
-                System.out.println(match);
-                System.out.println("--------------------");
+            String choice = program.scanner.nextLine().trim();
+
+            switch (choice) {
+
+                case "1":
+                    System.out.print("Enter report ID: ");
+                    String id = program.scanner.nextLine();
+
+                    Report result = program.searchByID(id);
+
+                    if (result != null) {
+                        System.out.println("\nSearch result:");
+                        System.out.println(result);
+
+                        ArrayList<Match> rankedMatches =
+                                program.findRankedMatches(result, 5);
+
+                        if (rankedMatches.isEmpty()) {
+                            System.out.println("\nNo potential matches found.");
+                        } else {
+                            System.out.println("\nTop 5 Potential Matches:");
+
+                            for (Match match : rankedMatches) {
+                                System.out.println(match);
+                                System.out.println("--------------------");
+                            }
+                        }
+
+                    } else {
+                        System.out.println("Report not found.");
+                    }
+                    break;
+
+                case "2":
+                    System.out.print("Enter keywords: ");
+                    String query = program.scanner.nextLine();
+
+                    ArrayList<Report> results =
+                            program.searchReports(query);
+
+                    if (results.isEmpty()) {
+                        System.out.println("No matching reports found.");
+                    } else {
+                        System.out.println("\nMatching Reports:");
+
+                        for (Report report : results) {
+                            System.out.println(report);
+                        }
+
+                        System.out.println("Total results: " + results.size());
+                    }
+                    break;
+
+                case "3":
+                    program.submitReport();
+                    break;    
+
+                case "4":
+                    running = false;
+                    System.out.println("Thank you for using the 5C Lost and Found System!");
+                    break;
+
+                default:
+                    System.out.println("Invalid option. Please choose 1, 2, 3, or 4.");
             }
-        }    
-
-        // Compare search performance using different queries.
-        program.compareSearchPerformance("black laptop");
-        program.compareSearchPerformance("water bottle");
-        program.compareSearchPerformance("electronics");
-
-        // Ask the user for a report ID.
-        System.out.print("Enter report ID to search: ");
-        String id = program.scanner.nextLine();
-
-        Report result = program.searchByID(id);
-
-        if (result != null) {
-            System.out.println("Search result: " + result);
-        } else {
-            System.out.println("Report not found.");
         }
-
-        System.out.println("Welcome to the 5C Lost and Found System!");
-        System.out.println("This program helps students find lost items.");
-        System.out.println("Number of reports loaded: " + program.reports.size());
     }
 }
