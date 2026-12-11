@@ -8,6 +8,13 @@ import java.util.HashMap;
 import java.util.HashSet;
 import java.util.PriorityQueue;
 import java.util.Scanner;
+import java.net.InetSocketAddress;
+import java.nio.charset.StandardCharsets;
+import java.util.Comparator;
+import com.sun.net.httpserver.HttpServer;
+import java.net.URLDecoder;
+import java.io.InputStream;
+import java.time.LocalDate;
 
 /**
  * The LostFoundCSV class manages the 5C Lost and Found System.
@@ -223,6 +230,271 @@ public class LostFoundCSV {
     }
 
     /**
+     * Retrieves the most recently reported lost items.
+     *
+     * @param limit maximum number of reports to return
+     * @return lost reports sorted from newest to oldest
+     */
+    public ArrayList<Report> getRecentLostReports(int limit) {
+
+        ArrayList<Report> recentReports = new ArrayList<>();
+
+        for (Report report : reports) {
+            if (report.isLost()) {
+                recentReports.add(report);
+            }
+        }
+
+        recentReports.sort(
+            Comparator.comparing((Report report) -> report.date).reversed()
+        );
+
+        if (recentReports.size() > limit) {
+            return new ArrayList<>(recentReports.subList(0, limit));
+        }
+
+        return recentReports;
+    }
+
+    /**
+     * Starts the HTTP server used by the React frontend.
+     */
+    private void startApiServer() throws IOException {
+
+        HttpServer server = HttpServer.create(
+            new InetSocketAddress(8080), 0
+        );
+
+        server.createContext("/api/recent-lost", exchange -> {
+
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Origin", "http://localhost:5173"
+            );
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Methods", "GET, OPTIONS"
+            );
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Headers", "Content-Type"
+            );
+
+            if (exchange.getRequestMethod().equals("OPTIONS")) {
+                exchange.sendResponseHeaders(204, -1);
+                exchange.close();
+                return;
+            }
+
+            if (!exchange.getRequestMethod().equals("GET")) {
+                exchange.sendResponseHeaders(405, -1);
+                exchange.close();
+                return;
+            }
+
+            ArrayList<Report> recentReports = getRecentLostReports(6);
+
+            StringBuilder json = new StringBuilder("[");
+
+            for (int i = 0; i < recentReports.size(); i++) {
+                Report report = recentReports.get(i);
+
+                if (i > 0) {
+                    json.append(",");
+                }
+
+                json.append("{")
+                    .append("\"id\":\"").append(escapeJSON(report.id)).append("\",")
+                    .append("\"itemName\":\"").append(escapeJSON(report.itemName)).append("\",")
+                    .append("\"category\":\"").append(escapeJSON(report.category)).append("\",")
+                    .append("\"description\":\"").append(escapeJSON(report.description)).append("\",")
+                    .append("\"location\":\"").append(escapeJSON(report.location)).append("\",")
+                    .append("\"date\":\"").append(escapeJSON(report.date)).append("\"")
+                    .append("}");
+            }
+
+            json.append("]");
+
+            byte[] response = json.toString().getBytes(StandardCharsets.UTF_8);
+
+            exchange.getResponseHeaders().set(
+                "Content-Type", "application/json; charset=UTF-8"
+            );
+
+            exchange.sendResponseHeaders(200, response.length);
+            exchange.getResponseBody().write(response);
+            exchange.close();
+        });
+
+        server.createContext("/api/search", exchange -> {
+
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Origin", "http://localhost:5173"
+            );
+
+            if (exchange.getRequestMethod().equals("OPTIONS")) {
+                exchange.sendResponseHeaders(204, -1);
+                exchange.close();
+                return;
+            }
+
+            if (!exchange.getRequestMethod().equals("GET")) {
+                exchange.sendResponseHeaders(405, -1);
+                exchange.close();
+                return;
+            }
+
+            String rawQuery = exchange.getRequestURI().getRawQuery();
+
+            String query = "";
+
+            if (rawQuery != null && rawQuery.startsWith("query=")) {
+                query = URLDecoder.decode(
+                    rawQuery.substring(6),
+                    StandardCharsets.UTF_8
+                );
+            }
+
+            ArrayList<Report> results = searchReports(query);
+
+            StringBuilder json = new StringBuilder("[");
+
+            for (int i = 0; i < results.size(); i++) {
+                Report report = results.get(i);
+
+                if (i > 0) {
+                    json.append(",");
+                }
+
+                json.append("{")
+                    .append("\"id\":\"").append(escapeJSON(report.id)).append("\",")
+                    .append("\"itemName\":\"").append(escapeJSON(report.itemName)).append("\",")
+                    .append("\"category\":\"").append(escapeJSON(report.category)).append("\",")
+                    .append("\"description\":\"").append(escapeJSON(report.description)).append("\",")
+                    .append("\"location\":\"").append(escapeJSON(report.location)).append("\",")
+                    .append("\"date\":\"").append(escapeJSON(report.date)).append("\"")
+                    .append("}");
+            }
+
+            json.append("]");
+
+            byte[] response = json.toString().getBytes(StandardCharsets.UTF_8);
+
+            exchange.getResponseHeaders().set(
+                "Content-Type", "application/json; charset=UTF-8"
+            );
+
+            exchange.sendResponseHeaders(200, response.length);
+            exchange.getResponseBody().write(response);
+            exchange.close();
+        });
+
+        server.createContext("/api/reports", exchange -> {
+
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Origin", "http://localhost:5173"
+            );
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Methods", "POST, OPTIONS"
+            );
+            exchange.getResponseHeaders().set(
+                "Access-Control-Allow-Headers", "Content-Type"
+            );
+
+            if (exchange.getRequestMethod().equals("OPTIONS")) {
+                exchange.sendResponseHeaders(204, -1);
+                exchange.close();
+                return;
+            }
+
+            if (!exchange.getRequestMethod().equals("POST")) {
+                exchange.sendResponseHeaders(405, -1);
+                exchange.close();
+                return;
+            }
+
+            // Read the submitted JSON.
+            InputStream input = exchange.getRequestBody();
+            String body = new String(input.readAllBytes(), StandardCharsets.UTF_8);
+
+            // Extract the submitted fields.
+            String type = getJSONValue(body, "type");
+            String itemName = getJSONValue(body, "itemName");
+            String category = getJSONValue(body, "category");
+            String description = getJSONValue(body, "description");
+            String location = getJSONValue(body, "location");
+            String date = getJSONValue(body, "date");
+            String contact = getJSONValue(body, "contact");
+
+            // Validate required fields.
+            if (type == null || (!type.equals("lost") && !type.equals("found"))
+                    || itemName == null || itemName.isBlank()
+                    || category == null || category.isBlank()
+                    || description == null || description.isBlank()
+                    || location == null || location.isBlank()
+                    || date == null || contact == null || contact.isBlank()) {
+
+                exchange.sendResponseHeaders(400, -1);
+                exchange.close();
+                return;
+            }
+
+            try {
+                LocalDate.parse(date);
+            } catch (Exception e) {
+                exchange.sendResponseHeaders(400, -1);
+                exchange.close();
+                return;
+            }
+
+            String prefix = type.equals("lost") ? "L" : "F";
+            String id = generateReportID(prefix);
+
+            Report report = new Report(
+                id, itemName, category, description,
+                location, date, contact
+            );
+
+            if (!addReport(report)) {
+                exchange.sendResponseHeaders(500, -1);
+                exchange.close();
+                return;
+            }
+
+            String responseJSON =
+                "{\"message\":\"Report submitted successfully.\",\"id\":\""
+                + escapeJSON(id) + "\"}";
+
+            byte[] response = responseJSON.getBytes(StandardCharsets.UTF_8);
+
+            exchange.getResponseHeaders().set(
+                "Content-Type", "application/json; charset=UTF-8"
+            );
+
+            exchange.sendResponseHeaders(201, response.length);
+            exchange.getResponseBody().write(response);
+            exchange.close();
+        });
+
+        server.start();
+
+        System.out.println("Frontend API running at http://localhost:8080");
+    }
+
+    /**
+     * Escapes special characters so text can be safely included in JSON.
+     */
+    private String escapeJSON(String value) {
+
+        if (value == null) {
+            return "";
+        }
+
+        return value.replace("\\", "\\\\")
+                    .replace("\"", "\\\"")
+                    .replace("\n", "\\n")
+                    .replace("\r", "\\r")
+                    .replace("\t", "\\t");
+    }
+
+    /**
      * Searches for reports containing all the words in the query.
      * Uses the inverted index to find matching reports efficiently.
      *
@@ -231,8 +503,99 @@ public class LostFoundCSV {
      */
     public ArrayList<Report> searchReports(String query) {
 
+        ArrayList<Report> results = new ArrayList<>();
+
+        Report report = searchByID(query.trim());
+
+        if (report != null) {
+            results.add(report);
+            return results;
+        }
+        
         // Use the inverted index to retrieve matching reports.
         return invertedIndex.search(query);
+    }
+
+    /**
+     * Extracts a string value from a JSON object.
+     *
+     * @param json the JSON request body
+     * @param key the field name to retrieve
+     * @return the field value, or null if it is missing or invalid
+     */
+    private String getJSONValue(String json, String key) {
+
+        String searchKey = "\"" + key + "\"";
+        int keyPosition = json.indexOf(searchKey);
+
+        if (keyPosition == -1) {
+            return null;
+        }
+
+        int colonPosition = json.indexOf(":", keyPosition);
+
+        if (colonPosition == -1) {
+            return null;
+        }
+
+        int start = json.indexOf("\"", colonPosition + 1);
+
+        if (start == -1) {
+            return null;
+        }
+
+        StringBuilder value = new StringBuilder();
+        boolean escaped = false;
+
+        for (int i = start + 1; i < json.length(); i++) {
+
+            char current = json.charAt(i);
+
+            if (escaped) {
+
+                switch (current) {
+                    case '"': value.append('"'); break;
+                    case '\\': value.append('\\'); break;
+                    case '/': value.append('/'); break;
+                    case 'n': value.append('\n'); break;
+                    case 'r': value.append('\r'); break;
+                    case 't': value.append('\t'); break;
+                    case 'b': value.append('\b'); break;
+                    case 'f': value.append('\f'); break;
+
+                    case 'u':
+                        if (i + 4 >= json.length()) {
+                            return null;
+                        }
+
+                        try {
+                            value.append((char) Integer.parseInt(
+                                json.substring(i + 1, i + 5), 16
+                            ));
+                            i += 4;
+                        } catch (NumberFormatException e) {
+                            return null;
+                        }
+                        break;
+
+                    default:
+                        return null;
+                }
+
+                escaped = false;
+
+            } else if (current == '\\') {
+                escaped = true;
+
+            } else if (current == '"') {
+                return value.toString();
+
+            } else {
+                value.append(current);
+            }
+        }
+
+        return null;
     }
 
     /**
@@ -678,6 +1041,11 @@ public class LostFoundCSV {
         // Load all reports and build the data structures.
         program.loadReports();
 
+        try {
+            program.startApiServer();
+        } catch (IOException e) {
+            System.out.println("Could not start frontend API: " + e.getMessage());
+        }
         boolean running = true;
 
         while (running) {
