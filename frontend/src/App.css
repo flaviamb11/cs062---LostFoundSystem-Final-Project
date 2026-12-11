@@ -364,19 +364,20 @@ a {
   box-shadow: 0 5px 18px rgba(65, 25, 40, 0.06);
 }
 
-.item-image-placeholder {
-  height: 170px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--accent-light);
-  color: var(--primary);
+.item-image {
+  width: 100%;
+  height: 190px;
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 12px;
 }
 
-.item-image-placeholder span {
-  font-size: 38px;
-  font-weight: 800;
-  letter-spacing: 2px;
+.item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  padding: 12px;
 }
 
 .item-card-content {

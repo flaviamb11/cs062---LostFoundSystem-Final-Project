@@ -1,6 +1,40 @@
 
 import { useState, useEffect } from 'react'
 import './App.css'
+import laptop from './assets/items/laptop.jpeg'
+import phone from './assets/items/phone.png'
+import calculator from './assets/items/calculator.jpeg'
+import books from './assets/items/books.jpeg'
+import backpack from './assets/items/backpack.jpeg'
+import keys from './assets/items/keys.jpeg'
+import waterBottle from './assets/items/water-bottle.jpeg'
+import hoodie from './assets/items/hoodie.jpeg'
+import headphones from './assets/items/headphones.png'
+import wallet from './assets/items/wallet.jpeg'
+import idCard from './assets/items/id-card.jpeg'
+import miscellaneous from './assets/items/miscellenous.jpeg'
+
+const itemImages = {
+  laptop,
+  phone,
+  calculator,
+  book: books,
+  books,
+  notebook: books,
+  backpack,
+  bag: backpack,
+  keys,
+  "water bottle": waterBottle,
+  waterbottle: waterBottle,
+  hoodie,
+  clothing: hoodie,
+  headphones,
+  wallet,
+  "id card": idCard,
+  id: idCard,
+  glasses: miscellaneous,
+  "pencil case": miscellaneous
+}
 
 function App() {
   const [lostItems, setLostItems] = useState([])
@@ -213,9 +247,14 @@ function App() {
             <div className="item-grid">
               {displayedItems.map((item) => (
                 <article className="item-card" key={item.id}>
-                  <div className="item-image-placeholder">
-                    <span>5C</span>
-                  </div>
+                <div className="item-image">
+                  <img
+                    src={
+                      itemImages[item.itemName.toLowerCase()] ||  miscellaneous
+                    }
+                    alt={item.itemName}
+                  />
+                </div>
 
                   <div className="item-card-content">
                     <span className="item-category">{item.category}</span>
@@ -281,7 +320,7 @@ function App() {
 
         <section className="features-section" id="features">
           <div className="features-content">
-            <p className="eyebrow">BUILT FOR THE 5Cs</p>
+            <p className="eyebrow">BUILT FOR THE 5 CLAREMONT COLLEGES</p>
             <h2>Making item recovery easier.</h2>
             <p>
               One shared place for the Claremont Colleges community
