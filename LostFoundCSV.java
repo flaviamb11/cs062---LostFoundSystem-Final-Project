@@ -458,11 +458,35 @@ public class LostFoundCSV {
                 return;
             }
 
-            String responseJSON =
-                "{\"message\":\"Report submitted successfully.\",\"id\":\""
-                + escapeJSON(id) + "\"}";
+            ArrayList<Match> rankedMatches = findRankedMatches(report, 5);
 
-            byte[] response = responseJSON.getBytes(StandardCharsets.UTF_8);
+            StringBuilder responseJSON = new StringBuilder();
+
+            responseJSON.append("{")
+                .append("\"message\":\"Report submitted successfully.\",")
+                .append("\"id\":\"").append(escapeJSON(id)).append("\",")
+                .append("\"matches\":[");
+
+            for (int i = 0; i < rankedMatches.size(); i++) {
+
+                Match match = rankedMatches.get(i);
+
+                if (i > 0) {
+                    responseJSON.append(",");
+                }
+
+                responseJSON.append("{")
+                    .append("\"score\":").append(match.getScore()).append(",")
+                    .append("\"lostReport\":")
+                    .append(reportToJSON(match.getLostReport())).append(",")
+                    .append("\"foundReport\":")
+                    .append(reportToJSON(match.getFoundReport()))
+                    .append("}");
+            }
+
+            responseJSON.append("]}");
+
+            byte[] response = responseJSON.toString().getBytes(StandardCharsets.UTF_8);
 
             exchange.getResponseHeaders().set(
                 "Content-Type", "application/json; charset=UTF-8"
@@ -476,6 +500,24 @@ public class LostFoundCSV {
         server.start();
 
         System.out.println("Frontend API running at http://localhost:8080");
+    }
+
+    /**
+     * Converts a report into a JSON object for the frontend.
+     *
+     * @param report the report to convert
+     * @return the report represented as JSON
+     */
+    private String reportToJSON(Report report) {
+
+        return "{"
+            + "\"id\":\"" + escapeJSON(report.id) + "\","
+            + "\"itemName\":\"" + escapeJSON(report.itemName) + "\","
+            + "\"category\":\"" + escapeJSON(report.category) + "\","
+            + "\"description\":\"" + escapeJSON(report.description) + "\","
+            + "\"location\":\"" + escapeJSON(report.location) + "\","
+            + "\"date\":\"" + escapeJSON(report.date) + "\""
+            + "}";
     }
 
     /**
