@@ -1,6 +1,6 @@
 # 5C Lost and Found System
 
-**Team Members:** Grace, Vincent, Xitlaly, and Flavia
+**Team Members:** Vincent, Xitlaly, Flavia, and Grace
 
 ## Project Overview
 
