@@ -57,6 +57,7 @@ function App() {
 
   const [submitting, setSubmitting] = useState(false)
   const [submitMessage, setSubmitMessage] = useState('')
+  const [potentialMatches, setPotentialMatches] = useState([])
 
   useEffect(() => {
     fetch('http://localhost:8080/api/recent-lost')
@@ -117,6 +118,7 @@ function App() {
 
     setSubmitting(true)
     setSubmitMessage('')
+    setPotentialMatches([])
 
     try {
       const response = await fetch('http://localhost:8080/api/reports', {
@@ -127,13 +129,16 @@ function App() {
         body: JSON.stringify(formData)
       })
 
-    if (!response.ok) {
-      throw new Error('Unable to submit report. Please check your details and try again.')
-    }
+      if (!response.ok) {
+        throw new Error(
+          'Unable to submit report. Please check your details and try again.'
+        )
+      }
 
-    const data = await response.json()
+      const data = await response.json()
 
       setSubmitMessage(`Report submitted successfully! Your ID is ${data.id}.`)
+      setPotentialMatches(data.matches || [])
 
       setFormData({
         type: 'lost',
@@ -147,13 +152,21 @@ function App() {
 
       setSearchResults(null)
 
+      const recentResponse = await fetch(
+        'http://localhost:8080/api/recent-lost'
+      )
+
+      if (recentResponse.ok) {
+        const recentData = await recentResponse.json()
+        setLostItems(recentData)
+      }
+
     } catch (error) {
       setSubmitMessage(error.message)
     } finally {
       setSubmitting(false)
     }
-  }
-
+}
 
   return (
     <div className="app">
@@ -405,17 +418,59 @@ function App() {
               }
               required
             />
-
+            
             <label htmlFor="category">Category</label>
-            <input
+            <select
               id="category"
               name="category"
-              value={formData.category}
+              value={formData.category === 'Other' || ![
+                'Electronics',
+                'Clothing',
+                'Bags',
+                'Books & Stationery',
+                'Accessories',
+                'Keys',
+                'Water Bottles'
+              ].includes(formData.category)
+                ? 'Other'
+                : formData.category}
               onChange={(event) =>
                 setFormData({ ...formData, category: event.target.value })
               }
               required
-            />
+            >
+              <option value="">Select a category</option>
+              <option value="Electronics">Electronics</option>
+              <option value="Clothing">Clothing</option>
+              <option value="Bags">Bags</option>
+              <option value="Books & Stationery">Books & Stationery</option>
+              <option value="Accessories">Accessories</option>
+              <option value="Keys">Keys</option>
+              <option value="Water Bottles">Water Bottles</option>
+              <option value="Other">Other</option>
+            </select>
+
+            {(formData.category === 'Other' ||
+              ![
+                '',
+                'Electronics',
+                'Clothing',
+                'Bags',
+                'Books & Stationery',
+                'Accessories',
+                'Keys',
+                'Water Bottles'
+              ].includes(formData.category)) && (
+              <input
+                type="text"
+                placeholder="Enter your category"
+                value={formData.category === 'Other' ? '' : formData.category}
+                onChange={(event) =>
+                  setFormData({ ...formData, category: event.target.value })
+                }
+                required
+              />
+            )}
 
             <label htmlFor="description">Description</label>
             <textarea
@@ -471,6 +526,42 @@ function App() {
               <p className="submit-message">{submitMessage}</p>
             )}
           </form>
+
+          {potentialMatches.length > 0 && (
+            <div className="potential-matches">
+              <h3>Potential Matches</h3>
+              <p>These reports may correspond to your submitted item.</p>
+
+              <div className="matches-grid">
+                {potentialMatches.map((match) => (
+                  <article
+                    className="match-card"
+                    key={`${match.lostReport.id}-${match.foundReport.id}`}
+                  >
+                    <h4>Match Score: {match.score.toFixed(2)}</h4>
+
+                    <div className="match-report">
+                      <span>Lost Item</span>
+                      <h5>{match.lostReport.itemName}</h5>
+                      <p>{match.lostReport.description}</p>
+                      <p>Category: {match.lostReport.category}</p>
+                      <p>Location: {match.lostReport.location}</p>
+                      <p>Report ID: {match.lostReport.id}</p>
+                    </div>
+
+                    <div className="match-report">
+                      <span>Found Item</span>
+                      <h5>{match.foundReport.itemName}</h5>
+                      <p>{match.foundReport.description}</p>
+                      <p>Category: {match.foundReport.category}</p>
+                      <p>Location: {match.foundReport.location}</p>
+                      <p>Report ID: {match.foundReport.id}</p>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
       </main>
