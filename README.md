@@ -1,8 +1,12 @@
-`# 5C Lost and Found System
+# 5C Lost and Found System
+
+**Team Members:** Grace, Vincent, Xitlaly, and Flavia
 
 ## Project Overview
 
-The 5C Lost and Found System is a Java application designed to help students across the Five Claremont Colleges organize and locate lost and found items. The system loads item reports from a CSV dataset and uses data structures to support report storage, ID-based lookup, keyword searching, and the identification of potential matches between lost and found items. Its search functionality uses an inverted index to retrieve reports containing specified keywords without scanning the entire dataset. The project also compares the performance of linear search and inverted-index search.
+The 5C Lost and Found System is a Java application with a React-based user interface designed to help students across the Five Claremont Colleges organize and locate lost and found items. The system loads item reports from a CSV dataset and uses data structures to support report storage, ID-based lookup, keyword searching, and the identification of potential matches between lost and found items.
+
+Its search functionality uses an inverted index to retrieve reports containing specified keywords without scanning the entire dataset. The project also compares the performance of linear search and inverted-index search. Users can interact with the system through a web interface to submit lost or found reports, browse reports, search for items, and view potential matches.
 
 ## Features
 
@@ -13,6 +17,7 @@ The 5C Lost and Found System is a Java application designed to help students acr
 - **Potential Match Identification:** Finds reports of the opposite type (lost or found) that share keywords with a given report.
 - **Match Ranking:** Uses a priority queue to prioritize potential matches with higher similarity scores.
 - **Search Performance Comparison:** Compares the average execution time of linear search and inverted-index search.
+- **Web Interface:** Provides a React frontend for submitting, browsing, and searching lost and found reports.
 
 ## Data Structures and Implementation
 
@@ -51,15 +56,16 @@ The project uses `lost_found_1000_records.csv`, a dataset containing 1,000 sampl
 
 Each report contains seven fields: an ID, item name, category, description, location, date, and contact information.
 
-The CSV file is included in the repository and is loaded when the application starts.
+The CSV file is included in the repository and is loaded when the backend application starts.
 
 ## Getting Started
 
 ### Requirements
 
 - Java Development Kit (JDK)
-- A terminal or Java-compatible IDE
+- Node.js and npm
 - Git
+- A terminal or Java-compatible IDE
 
 ### Clone the Repository
 
@@ -68,7 +74,7 @@ git clone https://github.com/flaviamb11/cs062---LostFoundSystem-Final-Project.gi
 cd cs062---LostFoundSystem-Final-Project
 ```
 
-### Compile the Project
+### Running the Backend
 
 Compile the Java source files:
 
@@ -76,17 +82,48 @@ Compile the Java source files:
 javac *.java
 ```
 
-### Run the Application
-
-Run the main class:
+Run the backend:
 
 ```bash
 java LostFoundCSV
 ```
 
-Make sure `lost_found_1000_records.csv` is in the same directory from which you run the program. The application reads this file when it starts.
+The backend API runs at:
 
-The program loads the reports, compares the performance of linear and inverted-index searches using sample queries, and prompts the user to enter a report ID to look up.
+```text
+http://localhost:8080
+```
+
+Make sure `lost_found_1000_records.csv` is in the same directory from which you run the Java application.
+
+### Running the Frontend
+
+Open a second terminal window and navigate to the frontend directory:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Vite will display a local development URL in the terminal, typically:
+
+```text
+http://localhost:5173
+```
+
+Open the URL in your browser to access the application.
+
+**Important:** Both the Java backend and React frontend must be running for the complete application to work.
+
+### Building the Frontend
+
+To create a production build:
+
+```bash
+cd frontend
+npm run build
+```
 
 ## Example Usage
 
@@ -141,17 +178,17 @@ The method checks that both approaches return the same reports, then measures th
 
 `InvertedIndexTest.java` contains tests for the inverted index implementation. These tests help verify that reports can be added to and removed from the index and that keyword searches return the expected results.
 
-To compile the project, including the test source file:
+Compile the Java source files, including the test source:
 
 ```bash
 javac *.java
 ```
 
-*Add the exact command used to execute the tests once the test runner is confirmed.*
-
 ## JavaDoc Documentation
 
-HTML documentation can be generated from the JavaDoc comments in the source files using:
+HTML documentation is generated from the JavaDoc comments in the source files.
+
+To generate the documentation:
 
 ```bash
 javadoc -d docs *.java
@@ -166,19 +203,27 @@ After generating the documentation, open `docs/index.html` in a browser.
 ```text
 cs062---LostFoundSystem-Final-Project/
 │
+├── frontend/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   └── App.css
+│   ├── package.json
+│   └── ...
+│
+├── docs/
+│   └── index.html
+│
 ├── InvertedIndex.java
 ├── InvertedIndexTest.java
 ├── LostFoundCSV.java
 ├── Match.java
 ├── Report.java
 ├── lost_found_1000_records.csv
-├── README.md
-└── docs/
-    └── index.html
+└── README.md
 ```
 
 ## Course
 
 **CSCI 062: Data Structures and Advanced Programming**
 
-Final Project
+**Fall 2026 Final Project**
