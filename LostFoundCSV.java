@@ -223,9 +223,12 @@ public class LostFoundCSV {
      * Searches for a report using its unique ID, ignoring letter case.
      *
      * @param id the ID of the report to search for
-     * @return the matching Report object, or null if no report is found
+     * @return the matching Report object, or null if no report is found or if id is null
      */
     private Report searchByID(String id) {
+        if (id == null) {
+            return null;
+        }  
         return reportsByID.get(id.trim().toUpperCase());
     }
 
