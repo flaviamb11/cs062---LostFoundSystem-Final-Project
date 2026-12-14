@@ -40,6 +40,9 @@ public class LostFoundCSV {
     // Maps each word to the reports containing that word.
     private InvertedIndex invertedIndex = new InvertedIndex();
 
+    // HTTP server on port 8080 that serves API endpoints to the React frontend
+    private HttpServer apiServer;
+
     /**
      * Reads reports from the CSV file and stores them
      * in the ArrayList, HashMap, and inverted index
@@ -501,6 +504,7 @@ public class LostFoundCSV {
         });
 
         server.start();
+        apiServer = server;
 
         System.out.println("Frontend API running at http://localhost:8080");
     }
@@ -1167,6 +1171,10 @@ public class LostFoundCSV {
                 default:
                     System.out.println("Invalid option. Please choose 1, 2, 3, or 4.");
             }
+        }
+
+        if (program.apiServer != null) {
+            program.apiServer.stop(0);
         }
     }
 }
